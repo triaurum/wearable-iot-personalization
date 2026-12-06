@@ -1,0 +1,19 @@
+\begin{table}[!t]
+\caption{Common-activity coverage and sensitivity in 149 CAPTURE-24 users. Common classes have at least one adaptation and five scoring windows. Panel (b) gives point estimates and 95\% user intervals from 2{,}000 revision resamples after averaging three seeds per user. The all-user observed mean matches Table~\ref{tab:deployment}, which uses the original bootstrap draws.}\label{tab:coverage-sensitivity}
+\centering\footnotesize
+\textit{(a) Windows in common classes (\%)}\par\smallskip
+{\setlength{\tabcolsep}{2pt}\begin{tabular}{@{}lrrrrrrrrr@{}}\toprule
+Pool & Mean & Min & P5 & P10 & Q1 & Med. & Q3 & P90 & Max\\\midrule
+Scoring & 90.8 & 3.9 & 56.0 & 76.1 & 86.9 & 99.3 & 100.0 & 100.0 & 100.0 \\
+Adaptation & 89.1 & 3.3 & 40.2 & 61.2 & 87.1 & 98.0 & 100.0 & 100.0 & 100.0 \\
+\bottomrule\end{tabular}}\par\smallskip
+\textit{(b) Benefit and increments by minimum scoring coverage (points)}\par\smallskip
+\begin{tabular}{@{}lccc@{}}\toprule
+& All ($n=149$) & 50\% ($n=141$) & 80\% ($n=123$)\\\midrule
+Observed & \shortstack{$-$2.30\\[0pt][$-$5.20, +0.22]} & \shortstack{$-$0.87\\[0pt][$-$3.25, +1.54]} & \shortstack{$-$1.06\\[0pt][$-$3.77, +1.45]}\\[2pt]
+Common & \shortstack{+2.09\\[0pt][$-$0.90, +5.05]} & \shortstack{+0.80\\[0pt][$-$1.89, +3.49]} & \shortstack{$-$0.49\\[0pt][$-$3.21, +2.00]}\\[2pt]
+Standardized & \shortstack{+4.72\\[0pt][+1.90, +7.68]} & \shortstack{+3.51\\[0pt][+0.82, +6.03]} & \shortstack{+2.82\\[0pt][$-$0.16, +5.24]}\\[2pt]
+Restriction & \shortstack{+4.39\\[0pt][+2.28, +7.04]} & \shortstack{+1.67\\[0pt][+0.77, +2.75]} & \shortstack{+0.57\\[0pt][+0.28, +0.87]}\\[2pt]
+Reweighting & \shortstack{+2.63\\[0pt][+0.88, +4.41]} & \shortstack{+2.71\\[0pt][+0.90, +4.56]} & \shortstack{+3.31\\[0pt][+1.45, +5.17]}\\[2pt]
+\bottomrule\end{tabular}
+\end{table}

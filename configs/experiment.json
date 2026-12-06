@@ -1,0 +1,41 @@
+{
+  "global_training": {
+    "algorithm": "FedAvg",
+    "rounds": 480,
+    "segment_rounds": 80,
+    "local_epochs": 1,
+    "learning_rate": 0.05,
+    "batch_size": 64,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "held_out_folds": 5,
+    "postprocessing": [
+      "layerwise batch normalization",
+      "CCVR"
+    ]
+  },
+  "local_adaptation": {
+    "epochs": [
+      1,
+      3,
+      10,
+      30
+    ],
+    "learning_rates": [
+      0.001,
+      0.005,
+      0.02,
+      0.05
+    ],
+    "batch_size": 64,
+    "seed": 27
+  },
+  "statistics": {
+    "unit": "participant",
+    "seed_aggregation": "mean within participant",
+    "bootstrap_samples": 2000
+  }
+}

@@ -1,0 +1,17 @@
+\begin{table*}[tp]
+\caption{Population-level candidate comparison under known conditions. Accuracies are three-seed means, and $n$ counts distinct users. The final columns compare the scenario choice with $P$ after averaging seeds within user. Contrasts use unrounded user means. Intervals are 95\% user-level paired bootstraps. The label n/a denotes conditions where the choice is $P$ by definition. $^{*}$Pre-specified before PAAWS free-living evaluation. $^{\ddagger}$post-diagnostic choice formulated after temporal diagnostics were examined.}
+\label{tab:decision}\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llrrrrrcr@{}}\toprule
+Dataset / users & Known condition (choice) & $n$ & $S$ & $G$ & $S+h$ & $P$ & Choice $-$ $P$ [95\% user CI] & Lower than $P$ (\%)\\\midrule
+% Generated from checked source data.
+CAPTURE-24, participating & Matched ($P$) & 150 & 69.7 & 71.3 & 73.2 & 74.7 & \textnormal{n/a} & \textnormal{n/a} \\
+ & Simulated reflection ($G$) & 150 & 68.2 & 69.6 & 65.8 & 69.0 & +0.5 [$-$0.6, 1.8] & 46.0 \\
+CAPTURE-24, fed.-held-out & Matched ($P$) & 150 & 68.0 & 69.7 & 72.7 & 73.8 & \textnormal{n/a} & \textnormal{n/a} \\
+ & Simulated reflection ($G$) & 150 & 67.3 & 68.9 & 64.0 & 66.1 & +2.8 [1.5, 4.3] & 39.3 \\
+ & Within-day mismatch ($S+h$)$^{\ddagger}$ & 149 & 64.1 & 58.8 & 65.6 & 61.8 & +3.8 [2.2, 5.4] & 39.6 \\
+PAAWS, participating & Paired left wrist ($P$) & 19 & 76.7 & 77.5 & 79.1 & 79.5 & \textnormal{n/a} & \textnormal{n/a} \\
+ & Simultaneous right wrist ($G$)$^{*}$ & 19 & 71.4 & 72.6 & 70.2 & 70.5 & +2.2 [0.4, 4.1] & 31.6 \\
+PAAWS, fed.-held-out & Paired left wrist ($P$) & 19 & 74.8 & 75.9 & 78.3 & 79.1 & \textnormal{n/a} & \textnormal{n/a} \\
+ & Simultaneous right wrist ($G$)$^{*}$ & 19 & 70.6 & 71.8 & 68.1 & 68.3 & +3.5 [1.1, 5.9] & 26.3 \\
+\bottomrule\end{tabular}
+\end{table*}

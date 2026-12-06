@@ -1,0 +1,11 @@
+\begin{table*}[!tp]
+\caption{Candidate classifiers, fitting inputs, frozen and fitted components, and scoring-time logits}
+\label{tab:candidates}\centering\footnotesize\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}lL{2.9cm}L{3.1cm}L{4.0cm}L{3.1cm}@{}}\toprule
+Model & Local input used & Frozen during fitting & Fitted component & Retained at scoring\\\midrule
+$S$ & None & Global backbone and head & None & $s_u(x)$\\
+$G$ & Adaptation class counts $n_{uy}$ & Global backbone and head & Closed-form offset $a_u=\log\pi_u-\log q$ & $s_u(x)+a_u$\\
+$S+h$ & Labeled adaptation windows and $a_u$ & Global backbone, head $s_u$ and offset $a_u$ & Zero-initialized linear residual $h_u(x)=W_hF(x)+b_h$ via (\ref{eq:h}) & $s_u(x)+h_u(x)$ ($a_u$ removed)\\
+$P$ & Labeled adaptation windows & Global backbone (main analysis) & Linear head $(W_p,b_p)$ initialized from $(W_s,b_s)$ & $W_pF(x)+b_p$\\
+\bottomrule\end{tabular}
+\end{table*}

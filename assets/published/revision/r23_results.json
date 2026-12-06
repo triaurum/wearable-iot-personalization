@@ -1,0 +1,978 @@
+{
+  "fingerprint": "791582b226a04fbad34cbcb373a03662e0ab316a08b19c1da7f90409dca158e3",
+  "FedAvg_Sa_head_ft": {
+    "n_users": 150,
+    "global_before_mean": 63.833524411030794,
+    "global_before_seed_minmax": [
+      63.7508184280774,
+      63.89351897616898
+    ],
+    "global_after_mean": 55.11342794457195,
+    "global_after_seed_minmax": [
+      54.93430082398559,
+      55.28820752165618
+    ],
+    "pers_before_mean": 72.73040309139984,
+    "pers_after_mean": 58.04055985893693,
+    "benefit_before_mean": 8.896878680369051,
+    "benefit_before_seed_minmax": [
+      8.473318337187957,
+      9.146502337867647
+    ],
+    "benefit_before_user_ci_20261202": [
+      8.89687868036905,
+      7.105740605967605,
+      10.943419167985299
+    ],
+    "benefit_after_mean": 2.9271319143649754,
+    "benefit_after_seed_minmax": [
+      2.400718746371493,
+      3.3631243203858405
+    ],
+    "benefit_after_user_ci_20261202": [
+      2.927131914364975,
+      1.3042351031621167,
+      4.637911728977422
+    ],
+    "paired_drop_mean": 5.969746766004075,
+    "paired_drop_seed_minmax": [
+      5.783378017481805,
+      6.072599590816463
+    ],
+    "paired_drop_user_ci_20261202": [
+      5.969746766004076,
+      4.499300356962351,
+      7.57634686224551
+    ],
+    "paired_drop_user_ci_20261109": [
+      5.969746766004076,
+      4.343360728439007,
+      7.609249961243125
+    ],
+    "all_3_seed_cis_above_zero": true,
+    "seeds": [
+      {
+        "seed": 0,
+        "global_before": 63.89351897616898,
+        "global_after": 54.93430082398559,
+        "pers_before": 73.04002131403662,
+        "pers_after": 58.297425144371424,
+        "benefit_before": 9.146502337867647,
+        "benefit_before_ci": [
+          7.3666877720004,
+          11.184318361144602
+        ],
+        "benefit_after": 3.3631243203858405,
+        "benefit_after_ci": [
+          1.7040191959936186,
+          5.081484939344898
+        ],
+        "paired_drop": 5.783378017481805,
+        "paired_drop_ci": [
+          4.106219266882616,
+          7.510016424695615
+        ]
+      },
+      {
+        "seed": 1,
+        "global_before": 63.85623582884602,
+        "global_after": 55.11777548807409,
+        "pers_before": 72.32955416603399,
+        "pers_after": 57.51849423444558,
+        "benefit_before": 8.473318337187957,
+        "benefit_before_ci": [
+          6.407724443865965,
+          10.660159328421631
+        ],
+        "benefit_after": 2.400718746371493,
+        "benefit_after_ci": [
+          0.7733592032840539,
+          4.121371722503816
+        ],
+        "paired_drop": 6.072599590816463,
+        "paired_drop_ci": [
+          4.415054752019527,
+          7.90739002794205
+        ]
+      },
+      {
+        "seed": 2,
+        "global_before": 63.7508184280774,
+        "global_after": 55.28820752165618,
+        "pers_before": 72.82163379412894,
+        "pers_after": 58.30576019799378,
+        "benefit_before": 9.07081536605155,
+        "benefit_before_ci": [
+          7.238256544923539,
+          11.090363684774228
+        ],
+        "benefit_after": 3.017552676337592,
+        "benefit_after_ci": [
+          1.2823054072952471,
+          4.889067076735905
+        ],
+        "paired_drop": 6.053262689713958,
+        "paired_drop_ci": [
+          4.443208630162211,
+          7.751029821700514
+        ]
+      }
+    ]
+  },
+  "Ditto": {
+    "own_global_baseline": {
+      "n_users": 150,
+      "global_before_mean": 63.81104497831274,
+      "global_before_seed_minmax": [
+        63.04691599119879,
+        64.5001968367121
+      ],
+      "global_after_mean": 55.846885854823505,
+      "global_after_seed_minmax": [
+        55.10038666440335,
+        56.61462871358288
+      ],
+      "pers_before_mean": 69.97339276959579,
+      "pers_after_mean": 52.71252653832499,
+      "benefit_before_mean": 6.162347791283056,
+      "benefit_before_seed_minmax": [
+        5.893312970278778,
+        6.335234554891683
+      ],
+      "benefit_before_user_ci_20261202": [
+        6.162347791283057,
+        4.394369859653608,
+        8.18344418718438
+      ],
+      "benefit_after_mean": -3.1343593164985073,
+      "benefit_after_seed_minmax": [
+        -3.4041417632166855,
+        -2.972302289760501
+      ],
+      "benefit_after_user_ci_20261202": [
+        -3.1343593164985073,
+        -4.655920240259832,
+        -1.4772323827516207
+      ],
+      "paired_drop_mean": 9.296707107781565,
+      "paired_drop_seed_minmax": [
+        9.285129745197045,
+        9.307536844652184
+      ],
+      "paired_drop_user_ci_20261202": [
+        9.296707107781565,
+        7.864858877974297,
+        10.85067533907232
+      ],
+      "paired_drop_user_ci_20261109": [
+        9.296707107781565,
+        7.733070654207591,
+        10.808916754842786
+      ],
+      "all_3_seed_cis_above_zero": true,
+      "seeds": [
+        {
+          "seed": 0,
+          "global_before": 63.88602210702734,
+          "global_after": 55.82564218648427,
+          "pers_before": 70.14451795570604,
+          "pers_after": 52.799008289965926,
+          "benefit_before": 6.2584958486787095,
+          "benefit_before_ci": [
+            4.445419621527348,
+            8.324697818494144
+          ],
+          "benefit_after": -3.0266338965183355,
+          "benefit_after_ci": [
+            -4.687338495099893,
+            -1.3220791989242235
+          ],
+          "paired_drop": 9.285129745197045,
+          "paired_drop_ci": [
+            7.585832337434022,
+            11.039939176017441
+          ]
+        },
+        {
+          "seed": 1,
+          "global_before": 63.04691599119879,
+          "global_after": 55.10038666440335,
+          "pers_before": 69.38215054609047,
+          "pers_after": 52.12808437464286,
+          "benefit_before": 6.335234554891683,
+          "benefit_before_ci": [
+            4.3146576208618415,
+            8.611310419636338
+          ],
+          "benefit_after": -2.972302289760501,
+          "benefit_after_ci": [
+            -4.593060719689256,
+            -1.2069080650007211
+          ],
+          "paired_drop": 9.307536844652184,
+          "paired_drop_ci": [
+            7.554307182543312,
+            11.188207638391447
+          ]
+        },
+        {
+          "seed": 2,
+          "global_before": 64.5001968367121,
+          "global_after": 56.61462871358288,
+          "pers_before": 70.39350980699089,
+          "pers_after": 53.2104869503662,
+          "benefit_before": 5.893312970278778,
+          "benefit_before_ci": [
+            4.036234031885057,
+            7.9704713739229
+          ],
+          "benefit_after": -3.4041417632166855,
+          "benefit_after_ci": [
+            -5.014803103319738,
+            -1.563341247072186
+          ],
+          "paired_drop": 9.297454733495464,
+          "paired_drop_ci": [
+            7.7273813593044265,
+            10.915724981454545
+          ]
+        }
+      ]
+    },
+    "own_global_balanced_accuracy": {
+      "n_users": 150,
+      "global_before_mean": 43.63203753633536,
+      "global_before_seed_minmax": [
+        42.984356761789535,
+        44.23266262860985
+      ],
+      "global_after_mean": 38.30114117492476,
+      "global_after_seed_minmax": [
+        37.76154689455923,
+        38.94178845557868
+      ],
+      "pers_before_mean": 48.08947516691343,
+      "pers_after_mean": 36.341498563420075,
+      "benefit_before_mean": 4.457437630578075,
+      "benefit_before_seed_minmax": [
+        4.014585725986711,
+        5.108100451152195
+      ],
+      "benefit_before_user_ci_20261202": [
+        4.457437630578074,
+        2.8677004818047758,
+        6.057309169568995
+      ],
+      "benefit_after_mean": -1.9596426115046761,
+      "benefit_after_seed_minmax": [
+        -2.4192878843731394,
+        -1.394670829535969
+      ],
+      "benefit_after_user_ci_20261202": [
+        -1.9596426115046763,
+        -2.935602659742418,
+        -0.8996394140469981
+      ],
+      "paired_drop_mean": 6.4170802420827515,
+      "paired_drop_seed_minmax": [
+        6.314595835200239,
+        6.502771280688165
+      ],
+      "paired_drop_user_ci_20261202": [
+        6.4170802420827515,
+        5.3832667505629335,
+        7.509187307793639
+      ],
+      "paired_drop_user_ci_20261109": [
+        6.4170802420827515,
+        5.284968815678751,
+        7.51540257683163
+      ],
+      "all_3_seed_cis_above_zero": true,
+      "seeds": [
+        {
+          "seed": 0,
+          "global_before": 43.67909321860669,
+          "global_after": 38.200088174636356,
+          "pers_before": 47.928719933202,
+          "pers_after": 36.135119054031435,
+          "benefit_before": 4.249626714595316,
+          "benefit_before_ci": [
+            2.6023022109358283,
+            5.95909431249239
+          ],
+          "benefit_after": -2.0649691206049208,
+          "benefit_after_ci": [
+            -3.118680360861988,
+            -0.9327515881404175
+          ],
+          "paired_drop": 6.314595835200239,
+          "paired_drop_ci": [
+            5.0571099150457455,
+            7.596987511930732
+          ]
+        },
+        {
+          "seed": 1,
+          "global_before": 42.984356761789535,
+          "global_after": 37.76154689455923,
+          "pers_before": 48.09245721294173,
+          "pers_after": 36.36687606502327,
+          "benefit_before": 5.108100451152195,
+          "benefit_before_ci": [
+            3.383978933621122,
+            6.847539755273533
+          ],
+          "benefit_after": -1.394670829535969,
+          "benefit_after_ci": [
+            -2.5102150786670854,
+            -0.1684613412896159
+          ],
+          "paired_drop": 6.502771280688165,
+          "paired_drop_ci": [
+            5.269310318773165,
+            7.870976131023091
+          ]
+        },
+        {
+          "seed": 2,
+          "global_before": 44.23266262860985,
+          "global_after": 38.94178845557868,
+          "pers_before": 48.24724835459656,
+          "pers_after": 36.52250057120553,
+          "benefit_before": 4.014585725986711,
+          "benefit_before_ci": [
+            2.408831208690587,
+            5.613305130951875
+          ],
+          "benefit_after": -2.4192878843731394,
+          "benefit_after_ci": [
+            -3.407793514160515,
+            -1.3571485163335963
+          ],
+          "paired_drop": 6.433873610359851,
+          "paired_drop_ci": [
+            5.306741911278569,
+            7.563922052183141
+          ]
+        }
+      ]
+    },
+    "common_calibrated_S_baseline": {
+      "n_users": 150,
+      "global_before_mean": 69.6873456733797,
+      "global_before_seed_minmax": [
+        69.4448981944151,
+        70.0409280028741
+      ],
+      "global_after_mean": 61.978095248500274,
+      "global_after_seed_minmax": [
+        61.64612529332397,
+        62.1596994272993
+      ],
+      "pers_before_mean": 69.97339276959579,
+      "pers_after_mean": 52.71252653832499,
+      "benefit_before_mean": 0.2860470962161054,
+      "benefit_before_seed_minmax": [
+        -0.06274764832463404,
+        0.8172989841410053
+      ],
+      "benefit_before_user_ci_20261202": [
+        0.2860470962161053,
+        -1.2339168296151755,
+        1.898176405345629
+      ],
+      "benefit_after_mean": -9.265568710175282,
+      "benefit_after_seed_minmax": [
+        -9.518040918681123,
+        -8.949212476933086
+      ],
+      "benefit_after_user_ci_20261202": [
+        -9.265568710175284,
+        -10.735581514932033,
+        -7.731494933118379
+      ],
+      "paired_drop_mean": 9.55161580639139,
+      "paired_drop_seed_minmax": [
+        9.433042687743585,
+        9.766511461074094
+      ],
+      "paired_drop_user_ci_20261202": [
+        9.551615806391391,
+        8.230105012409625,
+        10.941828221337206
+      ],
+      "paired_drop_user_ci_20261109": [
+        9.551615806391391,
+        8.20868234293982,
+        10.829892091622524
+      ],
+      "all_3_seed_cis_above_zero": true,
+      "seeds": [
+        {
+          "seed": 0,
+          "global_before": 70.0409280028741,
+          "global_after": 62.128461024877566,
+          "pers_before": 70.14451795570604,
+          "pers_after": 52.799008289965926,
+          "benefit_before": 0.10358995283194493,
+          "benefit_before_ci": [
+            -1.4620135074881384,
+            1.7993252165204174
+          ],
+          "benefit_after": -9.32945273491164,
+          "benefit_after_ci": [
+            -10.927198481778463,
+            -7.669935770204937
+          ],
+          "paired_drop": 9.433042687743585,
+          "paired_drop_ci": [
+            7.91727313942646,
+            10.846472877291777
+          ]
+        },
+        {
+          "seed": 1,
+          "global_before": 69.4448981944151,
+          "global_after": 61.64612529332397,
+          "pers_before": 69.38215054609047,
+          "pers_after": 52.12808437464286,
+          "benefit_before": -0.06274764832463404,
+          "benefit_before_ci": [
+            -1.736055115678495,
+            1.753097955986453
+          ],
+          "benefit_after": -9.518040918681123,
+          "benefit_after_ci": [
+            -11.080377489510894,
+            -7.8811755750661865
+          ],
+          "paired_drop": 9.455293270356487,
+          "paired_drop_ci": [
+            7.919125895419554,
+            11.051021301560082
+          ]
+        },
+        {
+          "seed": 2,
+          "global_before": 69.57621082284987,
+          "global_after": 62.1596994272993,
+          "pers_before": 70.39350980699089,
+          "pers_after": 53.2104869503662,
+          "benefit_before": 0.8172989841410053,
+          "benefit_before_ci": [
+            -0.8281933974932765,
+            2.6029997242832694
+          ],
+          "benefit_after": -8.949212476933086,
+          "benefit_after_ci": [
+            -10.485899877006865,
+            -7.263737893493408
+          ],
+          "paired_drop": 9.766511461074094,
+          "paired_drop_ci": [
+            8.182836876709812,
+            11.368108658715801
+          ]
+        }
+      ]
+    },
+    "max_p001_personal_logit_diff": 0.0
+  },
+  "FedROD": {
+    "own_global_baseline": {
+      "n_users": 150,
+      "global_before_mean": 56.087070047808446,
+      "global_before_seed_minmax": [
+        55.41675031451096,
+        56.653078940858016
+      ],
+      "global_after_mean": 43.09799627705499,
+      "global_after_seed_minmax": [
+        42.169587452031955,
+        44.19801997880176
+      ],
+      "pers_before_mean": 66.7672748061245,
+      "pers_after_mean": 54.630090158155845,
+      "benefit_before_mean": 10.680204758316044,
+      "benefit_before_seed_minmax": [
+        10.008359617989985,
+        11.601380926271991
+      ],
+      "benefit_before_user_ci_20261202": [
+        10.680204758316046,
+        9.024776977540478,
+        12.570809978916976
+      ],
+      "benefit_after_mean": 11.53209388110087,
+      "benefit_after_seed_minmax": [
+        10.703320139415139,
+        12.172614543957835
+      ],
+      "benefit_after_user_ci_20261202": [
+        11.532093881100868,
+        9.998275249036723,
+        13.03436030340854
+      ],
+      "paired_drop_mean": -0.8518891227848232,
+      "paired_drop_seed_minmax": [
+        -1.7119873419396527,
+        -0.2724464087289772
+      ],
+      "paired_drop_user_ci_20261202": [
+        -0.8518891227848233,
+        -2.184078859627038,
+        0.5456633788046833
+      ],
+      "paired_drop_user_ci_20261109": [
+        -0.8518891227848233,
+        -2.176921658571682,
+        0.5486507461952251
+      ],
+      "all_3_seed_cis_above_zero": false,
+      "seeds": [
+        {
+          "seed": 0,
+          "global_before": 56.191380888056365,
+          "global_after": 42.169587452031955,
+          "pers_before": 66.19974050604634,
+          "pers_after": 53.88993441196158,
+          "benefit_before": 10.008359617989985,
+          "benefit_before_ci": [
+            8.2351565366637,
+            11.875427344963501
+          ],
+          "benefit_after": 11.720346959929639,
+          "benefit_after_ci": [
+            10.06894596583873,
+            13.39768225275036
+          ],
+          "paired_drop": -1.7119873419396527,
+          "paired_drop_ci": [
+            -3.408195044453787,
+            -0.06627562563920167
+          ]
+        },
+        {
+          "seed": 1,
+          "global_before": 56.653078940858016,
+          "global_after": 44.19801997880176,
+          "pers_before": 67.08395267154418,
+          "pers_after": 54.90134011821689,
+          "benefit_before": 10.430873730686159,
+          "benefit_before_ci": [
+            8.584398430042263,
+            12.491290469342175
+          ],
+          "benefit_after": 10.703320139415139,
+          "benefit_after_ci": [
+            8.996619289774141,
+            12.377438203847284
+          ],
+          "paired_drop": -0.2724464087289772,
+          "paired_drop_ci": [
+            -1.9966090633329332,
+            1.360295261512704
+          ]
+        },
+        {
+          "seed": 2,
+          "global_before": 55.41675031451096,
+          "global_after": 42.926381400331245,
+          "pers_before": 67.01813124078295,
+          "pers_after": 55.09899594428908,
+          "benefit_before": 11.601380926271991,
+          "benefit_before_ci": [
+            9.689687924802783,
+            13.639361141143521
+          ],
+          "benefit_after": 12.172614543957835,
+          "benefit_after_ci": [
+            10.556985784436806,
+            13.766274740522766
+          ],
+          "paired_drop": -0.5712336176858398,
+          "paired_drop_ci": [
+            -2.004798035095987,
+            0.9691459321620549
+          ]
+        }
+      ]
+    },
+    "own_global_balanced_accuracy": {
+      "n_users": 150,
+      "global_before_mean": 46.19006087647076,
+      "global_before_seed_minmax": [
+        45.90449535392825,
+        46.50958421577322
+      ],
+      "global_after_mean": 37.72113799407345,
+      "global_after_seed_minmax": [
+        37.57442519925263,
+        37.8619869650184
+      ],
+      "pers_before_mean": 43.819169504024785,
+      "pers_after_mean": 35.84836634791908,
+      "benefit_before_mean": -2.370891372445986,
+      "benefit_before_seed_minmax": [
+        -3.0251970174455014,
+        -1.441004405830435
+      ],
+      "benefit_before_user_ci_20261202": [
+        -2.370891372445986,
+        -3.8458439862639047,
+        -0.7803388256866635
+      ],
+      "benefit_after_mean": -1.87277164615437,
+      "benefit_after_seed_minmax": [
+        -2.263402026803922,
+        -1.125208987165278
+      ],
+      "benefit_after_user_ci_20261202": [
+        -1.87277164615437,
+        -3.091811705539174,
+        -0.5917006278712406
+      ],
+      "paired_drop_mean": -0.49811972629161577,
+      "paired_drop_seed_minmax": [
+        -0.7954930929515909,
+        -0.31579541866515654
+      ],
+      "paired_drop_user_ci_20261202": [
+        -0.49811972629161594,
+        -1.5825286636880453,
+        0.516535592479461
+      ],
+      "paired_drop_user_ci_20261109": [
+        -0.49811972629161594,
+        -1.5155427443081384,
+        0.539651148572503
+      ],
+      "all_3_seed_cis_above_zero": false,
+      "seeds": [
+        {
+          "seed": 0,
+          "global_before": 46.50958421577322,
+          "global_after": 37.57442519925263,
+          "pers_before": 43.484387198327724,
+          "pers_after": 35.344721274758726,
+          "benefit_before": -3.0251970174455014,
+          "benefit_before_ci": [
+            -4.639666321337752,
+            -1.356533112485005
+          ],
+          "benefit_after": -2.2297039244939096,
+          "benefit_after_ci": [
+            -3.6419906474988117,
+            -0.8025298505627805
+          ],
+          "paired_drop": -0.7954930929515909,
+          "paired_drop_ci": [
+            -2.2042967263747792,
+            0.5306402456601567
+          ]
+        },
+        {
+          "seed": 1,
+          "global_before": 46.156103059710816,
+          "global_after": 37.8619869650184,
+          "pers_before": 43.509630365648796,
+          "pers_after": 35.59858493821448,
+          "benefit_before": -2.6464726940620222,
+          "benefit_before_ci": [
+            -4.228707592587891,
+            -0.9779050421209116
+          ],
+          "benefit_after": -2.263402026803922,
+          "benefit_after_ci": [
+            -3.5120807942960828,
+            -0.9539328355496881
+          ],
+          "paired_drop": -0.38307066725809985,
+          "paired_drop_ci": [
+            -1.6771155541737,
+            0.8315505024821435
+          ]
+        },
+        {
+          "seed": 2,
+          "global_before": 45.90449535392825,
+          "global_after": 37.727001817949336,
+          "pers_before": 44.463490948097814,
+          "pers_after": 36.60179283078405,
+          "benefit_before": -1.441004405830435,
+          "benefit_before_ci": [
+            -3.1729005354115,
+            0.3631348239437232
+          ],
+          "benefit_after": -1.125208987165278,
+          "benefit_after_ci": [
+            -2.374792351779335,
+            0.21763796219793577
+          ],
+          "paired_drop": -0.31579541866515654,
+          "paired_drop_ci": [
+            -1.554979046529108,
+            0.9585988420610535
+          ]
+        }
+      ]
+    },
+    "common_calibrated_S_baseline": {
+      "n_users": 150,
+      "global_before_mean": 69.6873456733797,
+      "global_before_seed_minmax": [
+        69.4448981944151,
+        70.0409280028741
+      ],
+      "global_after_mean": 61.978095248500274,
+      "global_after_seed_minmax": [
+        61.64612529332397,
+        62.1596994272993
+      ],
+      "pers_before_mean": 66.7672748061245,
+      "pers_after_mean": 54.630090158155845,
+      "benefit_before_mean": -2.9200708672551983,
+      "benefit_before_seed_minmax": [
+        -3.8411874968277457,
+        -2.360945522870921
+      ],
+      "benefit_before_user_ci_20261202": [
+        -2.9200708672551983,
+        -4.4720941351847,
+        -1.4111152183050786
+      ],
+      "benefit_after_mean": -7.348005090344422,
+      "benefit_after_seed_minmax": [
+        -8.238526612915978,
+        -6.744785175107073
+      ],
+      "benefit_after_user_ci_20261202": [
+        -7.348005090344422,
+        -8.756362766486918,
+        -5.925655017296472
+      ],
+      "paired_drop_mean": 4.427934223089223,
+      "paired_drop_seed_minmax": [
+        4.383839652236152,
+        4.502623900943287
+      ],
+      "paired_drop_user_ci_20261202": [
+        4.427934223089223,
+        3.2050332768792287,
+        5.662464638478351
+      ],
+      "paired_drop_user_ci_20261109": [
+        4.427934223089223,
+        3.2501328153762197,
+        5.6716455617088934
+      ],
+      "all_3_seed_cis_above_zero": true,
+      "seeds": [
+        {
+          "seed": 0,
+          "global_before": 70.0409280028741,
+          "global_after": 62.128461024877566,
+          "pers_before": 66.19974050604634,
+          "pers_after": 53.88993441196158,
+          "benefit_before": -3.8411874968277457,
+          "benefit_before_ci": [
+            -5.486302521375915,
+            -2.170181691269356
+          ],
+          "benefit_after": -8.238526612915978,
+          "benefit_after_ci": [
+            -9.793817260936345,
+            -6.682912331313597
+          ],
+          "paired_drop": 4.39733911608823,
+          "paired_drop_ci": [
+            2.8222048008671305,
+            5.979795286951458
+          ]
+        },
+        {
+          "seed": 1,
+          "global_before": 69.4448981944151,
+          "global_after": 61.64612529332397,
+          "pers_before": 67.08395267154418,
+          "pers_after": 54.90134011821689,
+          "benefit_before": -2.360945522870921,
+          "benefit_before_ci": [
+            -4.051958314698321,
+            -0.6423125292464662
+          ],
+          "benefit_after": -6.744785175107073,
+          "benefit_after_ci": [
+            -8.24314484260129,
+            -5.24238299440568
+          ],
+          "paired_drop": 4.383839652236152,
+          "paired_drop_ci": [
+            2.6846258615972,
+            6.037821086869076
+          ]
+        },
+        {
+          "seed": 2,
+          "global_before": 69.57621082284987,
+          "global_after": 62.1596994272993,
+          "pers_before": 67.01813124078295,
+          "pers_after": 55.09899594428908,
+          "benefit_before": -2.558079582066928,
+          "benefit_before_ci": [
+            -4.396678150580561,
+            -0.7958153454460376
+          ],
+          "benefit_after": -7.060703483010217,
+          "benefit_after_ci": [
+            -8.669895711941104,
+            -5.476232826032244
+          ],
+          "paired_drop": 4.502623900943287,
+          "paired_drop_ci": [
+            3.091977205834436,
+            5.8537098702053
+          ]
+        }
+      ]
+    },
+    "max_p001_personal_logit_diff": 0.0,
+    "structural_note": "FedRoD trains its generic G-head with Balanced Softmax (class-balanced loss) while its personalized P-head optimizes empirical cross-entropy; thus overall accuracy pers - S_own combines class-prior adjustment with appearance adaptation, so balanced accuracy is reported alongside."
+  },
+  "common_S_own_global_methods": {
+    "Head-only FT (main, own global = S)": {
+      "benefit_before_mean": 5.000094151095937,
+      "benefit_before_seed_minmax": [
+        4.689249983058218,
+        5.349491303768003
+      ],
+      "benefit_after_mean": 0.950596623270611,
+      "benefit_after_seed_minmax": [
+        0.8220379294946698,
+        1.1068674899317545
+      ],
+      "paired_drop_mean": 4.049497527825326,
+      "paired_drop_seed_minmax": [
+        3.8672120535635472,
+        4.242623813836248
+      ],
+      "all_3_seed_cis_above_zero": true,
+      "seeds": [
+        {
+          "benefit_before": 4.689249983058218,
+          "benefit_after": 0.8220379294946698,
+          "drop": 3.8672120535635472,
+          "ci_lower": 2.6719134764190953,
+          "ci_upper": 5.08099309165345
+        },
+        {
+          "benefit_before": 5.349491303768003,
+          "benefit_after": 1.1068674899317545,
+          "drop": 4.242623813836248,
+          "ci_lower": 2.918421730080615,
+          "ci_upper": 5.60565961457666
+        },
+        {
+          "benefit_before": 4.961541166461591,
+          "benefit_after": 0.9228844503854085,
+          "drop": 4.038656716076183,
+          "ci_lower": 2.8341312437980672,
+          "ci_upper": 5.30586744963586
+        }
+      ]
+    },
+    "kNN-Per (own global = S)": {
+      "benefit_before_mean": 4.264110538498637,
+      "benefit_before_seed_minmax": [
+        4.077142284596501,
+        4.538314688554684
+      ],
+      "benefit_after_mean": -1.26185790092487,
+      "benefit_after_seed_minmax": [
+        -1.5153082131234676,
+        -0.897545462748841
+      ],
+      "paired_drop_mean": 5.525968439423508,
+      "paired_drop_seed_minmax": [
+        5.435860151303526,
+        5.692182855468195
+      ],
+      "all_3_seed_cis_above_zero": true,
+      "seeds": [
+        {
+          "benefit_before": 4.1768746423447265,
+          "benefit_after": -1.5153082131234676,
+          "drop": 5.692182855468195,
+          "ci_lower": 4.454527964757551,
+          "ci_upper": 6.8828529635201665
+        },
+        {
+          "benefit_before": 4.538314688554684,
+          "benefit_after": -0.897545462748841,
+          "drop": 5.435860151303526,
+          "ci_lower": 4.033132691044439,
+          "ci_upper": 6.822996647151155
+        },
+        {
+          "benefit_before": 4.077142284596501,
+          "benefit_after": -1.3727200269023017,
+          "drop": 5.449862311498802,
+          "ci_lower": 4.213360676591312,
+          "ci_upper": 6.742160632846574
+        }
+      ]
+    },
+    "Full FT (own global = S)": {
+      "benefit_before_mean": 3.318396844775151,
+      "benefit_before_seed_minmax": [
+        2.8981048639087574,
+        4.02946041479476
+      ],
+      "benefit_after_mean": -3.6849609881324583,
+      "benefit_after_seed_minmax": [
+        -3.7422167292358868,
+        -3.608542579566635
+      ],
+      "paired_drop_mean": 7.003357832907611,
+      "paired_drop_seed_minmax": [
+        6.506647443475393,
+        7.771677144030646
+      ],
+      "all_3_seed_cis_above_zero": true,
+      "seeds": [
+        {
+          "benefit_before": 2.8981048639087574,
+          "benefit_after": -3.608542579566635,
+          "drop": 6.506647443475393,
+          "ci_lower": 5.182537463509407,
+          "ci_upper": 7.809265389864057
+        },
+        {
+          "benefit_before": 3.0276252556219365,
+          "benefit_after": -3.7041236555948536,
+          "drop": 6.731748911216791,
+          "ci_lower": 5.1377913828374435,
+          "ci_upper": 8.410163456312377
+        },
+        {
+          "benefit_before": 4.02946041479476,
+          "benefit_after": -3.7422167292358868,
+          "drop": 7.771677144030646,
+          "ci_lower": 6.416774374594406,
+          "ci_upper": 9.145790261281578
+        }
+      ]
+    }
+  },
+  "structural_no_standalone_global": [
+    "FedBABU, head FT (frozen random head during federated body training)",
+    "FedBABU, full FT (frozen random head during federated body training)",
+    "FedBN (local BatchNorm statistics kept strictly client-local)",
+    "FedALA (server average serves only as adaptive local mixing source, not deployed standalone)",
+    "FedPer (classifier head never aggregated on server)",
+    "FedRep (classifier head never aggregated on server)",
+    "LG-FedAvg (representation layers kept strictly local)",
+    "Local only (no federated server model)"
+  ]
+}

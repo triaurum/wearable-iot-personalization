@@ -1,0 +1,32 @@
+{
+  "capture24": {
+    "sample_rate_hz": 30,
+    "window_seconds": 10,
+    "classes": 6,
+    "adaptation_cap": 2000,
+    "selection_cap": 600,
+    "evaluation_pool_cap": 1500,
+    "deployment_block_windows": 30
+  },
+  "extrasensory": {
+    "sample_rate_hz": 25,
+    "window_seconds": 10,
+    "classes": 4,
+    "adaptation_cap": 2000,
+    "selection_cap": 600,
+    "evaluation_pool_cap": 1500,
+    "deployment_block_windows": 5
+  },
+  "paaws": {
+    "sample_rate_hz": 30,
+    "window_seconds": 10,
+    "classes": 6,
+    "global_training_cap": 2000,
+    "deployment_block_windows": 30
+  },
+  "split_fractions": [
+    0.35,
+    0.25,
+    0.4
+  ]
+}

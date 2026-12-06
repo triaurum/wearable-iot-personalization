@@ -1,0 +1,38 @@
+[
+  {
+    "label": "CAPTURE-24, temporal",
+    "n": 149,
+    "total": -9.677617592375633,
+    "habit": -6.725989294941783,
+    "appearance": -2.9516282974338495,
+    "signal_candidate": -5.249904596219707,
+    "final_candidate": -4.427712996155925
+  },
+  {
+    "label": "CAPTURE-24, rotation (new)",
+    "n": 150,
+    "total": -5.799572999938917,
+    "habit": 0.29690574048117213,
+    "appearance": -6.096478740420089,
+    "signal_candidate": -7.232624977226436,
+    "final_candidate": 1.4330519772875192
+  },
+  {
+    "label": "PAAWS, participating",
+    "n": 19,
+    "total": -3.7893247273570836,
+    "habit": 0.45288985451408337,
+    "appearance": -4.242214581871167,
+    "signal_candidate": -3.6342943653521758,
+    "final_candidate": -0.15503036200490783
+  },
+  {
+    "label": "PAAWS, new",
+    "n": 19,
+    "total": -6.447614333156395,
+    "habit": 0.2176513652716494,
+    "appearance": -6.665265698428044,
+    "signal_candidate": -5.884485572145252,
+    "final_candidate": -0.5631287610111428
+  }
+]

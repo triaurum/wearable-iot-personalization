@@ -1,0 +1,20 @@
+\begin{table*}[tp]
+\caption{Main deployment comparisons. Accuracy is in percent and benefit in percentage points. Intervals are 95\% paired user bootstraps (2{,}000 draws) after averaging each user's three seeds. Contrasts use unrounded user means. \emph{Participating} users train the global model. \emph{Federation-held-out} (\emph{new}) users are absent from global training and contribute selection windows to pooled tuning. \emph{Selection-held-out} users enter neither global training nor in-fold tuning. Both held-out groups fit $P$ on their own adaptation data. The final column gives the percentage with strictly negative benefit.}
+\label{tab:deployment}\centering\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}llrrrrr@{}}\toprule
+Dataset / user setting & Scoring condition & $n$ & $\Acc(S)$ & $\Acc(P)$ & $\Delta$ [95\% user CI] & Lower than $S$ (\%)\\\midrule
+% Generated from checked source data.
+CAPTURE-24, federation-held-out & Matched condition & 150 & 68.0 & 73.8 & +5.8 [4.4, 7.2] & 23.3 \\
+ & Three-axis rotation & 150 & 61.0 & 60.9 & 0.0 [$-$1.3, 1.2] & 52.0 \\
+ & Later windows, retrospective all-period ref. & 149 & 64.1 & 71.5 & +7.4 [5.4, 9.4] & 26.2 \\
+ & Later windows, early-only adaptation & 149 & 64.1 & 61.8 & $-$2.3 [$-$4.8, 0.2] & 55.0 \\
+CAPTURE-24, participating & Matched condition & 150 & 69.7 & 74.7 & +5.0 [3.9, 6.2] & 22.0 \\
+ & Three-axis rotation & 150 & 62.0 & 62.9 & +1.0 [$-$0.1, 2.0] & 43.3 \\
+PAAWS, participating & Paired left wrist & 19 & 76.7 & 79.5 & +2.8 [1.5, 4.3] & 15.8 \\
+ & Simultaneous right wrist & 19 & 71.4 & 70.5 & $-$1.0 [$-$3.2, 1.4] & 57.9 \\
+PAAWS, federation-held-out (pooled) & Paired left wrist & 19 & 74.8 & 79.1 & +4.2 [2.5, 6.2] & 0.0 \\
+ & Simultaneous right wrist & 19 & 70.6 & 68.3 & $-$2.2 [$-$5.0, 0.8] & 68.4 \\
+PAAWS, selection-held-out (in-fold dev) & Paired left wrist & 19 & \paDevLeftS{} & \paDevLeftP{} & \paDevBeforeCI{} & \paDevLeftLowerPct{} \\
+ & Simultaneous right wrist & 19 & \paDevRightS{} & \paDevRightP{} & \paDevAfterCI{} & \paDevRightLowerPct{} \\
+\bottomrule\end{tabular}
+\end{table*}

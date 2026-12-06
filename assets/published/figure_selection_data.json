@@ -1,0 +1,431 @@
+{
+  "orientation": [
+    {
+      "dataset": "C24",
+      "setting": "v3",
+      "condition": "x15",
+      "n": 150,
+      "difference": {
+        "v": -3.0819378700738103,
+        "ci": [
+          -4.112066369303118,
+          -2.087970326211555
+        ]
+      },
+      "global_retention_by_seed": [
+        0.905637136329613,
+        0.922770026869481,
+        0.9045564140185698
+      ],
+      "all_seeds_global_usable": true
+    },
+    {
+      "dataset": "C24",
+      "setting": "v3",
+      "condition": "x30",
+      "n": 150,
+      "difference": {
+        "v": -2.0807171468371504,
+        "ci": [
+          -3.271761822004288,
+          -0.8619932203191438
+        ]
+      },
+      "global_retention_by_seed": [
+        0.7658748039419773,
+        0.7564878558717375,
+        0.7160599120126944
+      ],
+      "all_seeds_global_usable": true
+    },
+    {
+      "dataset": "C24",
+      "setting": "v3",
+      "condition": "x45",
+      "n": 150,
+      "difference": {
+        "v": -0.6256070287347755,
+        "ci": [
+          -1.9790220593746246,
+          0.7490551809336446
+        ]
+      },
+      "global_retention_by_seed": [
+        0.6020000434880725,
+        0.6361357769369463,
+        0.631066113119795
+      ],
+      "all_seeds_global_usable": true
+    },
+    {
+      "dataset": "C24",
+      "setting": "v3",
+      "condition": "x60",
+      "n": 150,
+      "difference": {
+        "v": 0.7727081774022516,
+        "ci": [
+          -0.6325472861443052,
+          2.1999900342975796
+        ]
+      },
+      "global_retention_by_seed": [
+        0.5607173811649128,
+        0.5640756808711062,
+        0.5890231565471116
+      ],
+      "all_seeds_global_usable": true
+    },
+    {
+      "dataset": "C24",
+      "setting": "v3",
+      "condition": "x90",
+      "n": 150,
+      "difference": {
+        "v": 2.5681898293533854,
+        "ci": [
+          1.0453942993556697,
+          4.017462098635821
+        ]
+      },
+      "global_retention_by_seed": [
+        0.58779316011747,
+        0.4792850862728561,
+        0.5121028885778925
+      ],
+      "all_seeds_global_usable": false
+    },
+    {
+      "dataset": "C24",
+      "setting": "ffy",
+      "condition": "x15",
+      "n": 150,
+      "difference": {
+        "v": -3.419093580320535,
+        "ci": [
+          -4.625490538811843,
+          -2.1375592337700096
+        ]
+      },
+      "global_retention_by_seed": [
+        0.8976432992090868,
+        0.9203410577494151,
+        0.9046902931278951
+      ],
+      "all_seeds_global_usable": true
+    },
+    {
+      "dataset": "C24",
+      "setting": "ffy",
+      "condition": "x30",
+      "n": 150,
+      "difference": {
+        "v": -2.0336994268682194,
+        "ci": [
+          -3.418160875325666,
+          -0.6040408385658893
+        ]
+      },
+      "global_retention_by_seed": [
+        0.7369403172292266,
+        0.7287092582067939,
+        0.769041927700011
+      ],
+      "all_seeds_global_usable": true
+    },
+    {
+      "dataset": "C24",
+      "setting": "ffy",
+      "condition": "x45",
+      "n": 150,
+      "difference": {
+        "v": -0.27007658156241043,
+        "ci": [
+          -1.7912489095838215,
+          1.2211347058845243
+        ]
+      },
+      "global_retention_by_seed": [
+        0.6056353516321397,
+        0.5867744492912617,
+        0.6621560971625949
+      ],
+      "all_seeds_global_usable": true
+    },
+    {
+      "dataset": "C24",
+      "setting": "ffy",
+      "condition": "x60",
+      "n": 150,
+      "difference": {
+        "v": 1.8091979646893666,
+        "ci": [
+          0.04764287200032018,
+          3.421315749110342
+        ]
+      },
+      "global_retention_by_seed": [
+        0.5500166108576446,
+        0.5330796507286255,
+        0.6057543812595216
+      ],
+      "all_seeds_global_usable": true
+    },
+    {
+      "dataset": "C24",
+      "setting": "ffy",
+      "condition": "x90",
+      "n": 150,
+      "difference": {
+        "v": 4.042505399194471,
+        "ci": [
+          2.5943291989854464,
+          5.531908367426868
+        ]
+      },
+      "global_retention_by_seed": [
+        0.5604292356232957,
+        0.5280809737606058,
+        0.5474460230090884
+      ],
+      "all_seeds_global_usable": true
+    },
+    {
+      "dataset": "PA",
+      "setting": "fl",
+      "condition": "x15",
+      "n": 19,
+      "difference": {
+        "v": -1.4925170276188922,
+        "ci": [
+          -2.3426974013361637,
+          -0.6210572601408446
+        ]
+      },
+      "global_retention_by_seed": [
+        0.9852623925560174,
+        0.984005555308666,
+        0.9895292211315776
+      ],
+      "all_seeds_global_usable": true
+    },
+    {
+      "dataset": "PA",
+      "setting": "fl",
+      "condition": "x30",
+      "n": 19,
+      "difference": {
+        "v": 0.04378525957351349,
+        "ci": [
+          -0.9280848697264369,
+          0.8434198047386587
+        ]
+      },
+      "global_retention_by_seed": [
+        0.9447527092358731,
+        0.949354702682823,
+        0.946980355700022
+      ],
+      "all_seeds_global_usable": true
+    },
+    {
+      "dataset": "PA",
+      "setting": "fl",
+      "condition": "x45",
+      "n": 19,
+      "difference": {
+        "v": 1.7049374003645148,
+        "ci": [
+          0.37331120359530445,
+          2.8950248878050764
+        ]
+      },
+      "global_retention_by_seed": [
+        0.8881808032877918,
+        0.8777083414068126,
+        0.8795018496940928
+      ],
+      "all_seeds_global_usable": true
+    },
+    {
+      "dataset": "PA",
+      "setting": "fl",
+      "condition": "x60",
+      "n": 19,
+      "difference": {
+        "v": 3.115389476299932,
+        "ci": [
+          1.595894463723134,
+          4.510530296117567
+        ]
+      },
+      "global_retention_by_seed": [
+        0.8254968063932079,
+        0.7956032890180291,
+        0.8079190438165238
+      ],
+      "all_seeds_global_usable": true
+    },
+    {
+      "dataset": "PA",
+      "setting": "fl",
+      "condition": "x90",
+      "n": 19,
+      "difference": {
+        "v": 5.796275817536121,
+        "ci": [
+          3.5278917751879915,
+          8.00425168807274
+        ]
+      },
+      "global_retention_by_seed": [
+        0.6854304132687352,
+        0.6616599516058773,
+        0.684756807356244
+      ],
+      "all_seeds_global_usable": true
+    },
+    {
+      "dataset": "PA",
+      "setting": "ffl",
+      "condition": "x15",
+      "n": 19,
+      "difference": {
+        "v": -1.89321540697703,
+        "ci": [
+          -3.181049073990338,
+          -0.66943287385944
+        ]
+      },
+      "global_retention_by_seed": [
+        0.9873562068803451,
+        0.9948782857183693,
+        0.9821836995725338
+      ],
+      "all_seeds_global_usable": true
+    },
+    {
+      "dataset": "PA",
+      "setting": "ffl",
+      "condition": "x30",
+      "n": 19,
+      "difference": {
+        "v": 0.4094222673645584,
+        "ci": [
+          -1.0811831889446901,
+          1.7172719085669015
+        ]
+      },
+      "global_retention_by_seed": [
+        0.9491490205255881,
+        0.9556205875588268,
+        0.960290646334469
+      ],
+      "all_seeds_global_usable": true
+    },
+    {
+      "dataset": "PA",
+      "setting": "ffl",
+      "condition": "x45",
+      "n": 19,
+      "difference": {
+        "v": 2.209584667245361,
+        "ci": [
+          0.4626315879213965,
+          3.8282951413442055
+        ]
+      },
+      "global_retention_by_seed": [
+        0.8782581088242523,
+        0.8870386480101771,
+        0.8897418786319499
+      ],
+      "all_seeds_global_usable": true
+    },
+    {
+      "dataset": "PA",
+      "setting": "ffl",
+      "condition": "x60",
+      "n": 19,
+      "difference": {
+        "v": 4.1064629386866685,
+        "ci": [
+          2.242971481175511,
+          6.1695946382387685
+        ]
+      },
+      "global_retention_by_seed": [
+        0.7920949824087807,
+        0.7982310633988354,
+        0.7952929313517371
+      ],
+      "all_seeds_global_usable": true
+    },
+    {
+      "dataset": "PA",
+      "setting": "ffl",
+      "condition": "x90",
+      "n": 19,
+      "difference": {
+        "v": 6.993390697574476,
+        "ci": [
+          4.688842005283291,
+          9.34076033517194
+        ]
+      },
+      "global_retention_by_seed": [
+        0.6295692832994209,
+        0.6462992695824714,
+        0.6541357375871956
+      ],
+      "all_seeds_global_usable": true
+    }
+  ],
+  "candidate_choices": [
+    {
+      "dataset": "PA",
+      "setting": "fl",
+      "condition": "RightWrist_1",
+      "phase": "all",
+      "n": 19,
+      "difference": {
+        "v": 2.1881316735072183,
+        "ci": [
+          0.4426022651105771,
+          4.109581849489188
+        ]
+      },
+      "below_P_percent": 31.57894736842105
+    },
+    {
+      "dataset": "PA",
+      "setting": "ffl",
+      "condition": "RightWrist_1",
+      "phase": "all",
+      "n": 19,
+      "difference": {
+        "v": 3.490824608468855,
+        "ci": [
+          1.079232446824575,
+          5.886538862393679
+        ]
+      },
+      "below_P_percent": 26.31578947368421
+    },
+    {
+      "dataset": "C24",
+      "setting": "ffy",
+      "condition": "identity",
+      "phase": "cut",
+      "n": 149,
+      "difference": {
+        "v": 3.8128591383319215,
+        "ci": [
+          2.175563752687666,
+          5.393761296504945
+        ]
+      },
+      "below_P_percent": 39.59731543624161
+    }
+  ]
+}

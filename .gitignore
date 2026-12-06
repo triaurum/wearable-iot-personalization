@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+data/
+results/
+*.npz
+*.npy
+*.pt
+*.pth
+*.onnx
+*.log

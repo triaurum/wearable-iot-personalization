@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="516pt" height="240pt" viewBox="0 0 516 240">
+<defs>
+<symbol id="watch" viewBox="0 0 48 48">
+  <path d="M17 2.5h14l2.2 10h-18.4z" fill="#4A5568" stroke="#1F2A44" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M14.8 35.5h18.4l-2.2 10h-14z" fill="#4A5568" stroke="#1F2A44" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="38" y="20.5" width="3.6" height="7" rx="1.2" fill="#4A5568" stroke="#1F2A44" stroke-width="1.4"/>
+  <rect x="9.5" y="10.5" width="29" height="27" rx="7.5" fill="#EAF0F7" stroke="#1F2A44" stroke-width="2"/>
+  <rect x="13.5" y="14.5" width="21" height="19" rx="4.5" fill="#22B2E8" stroke="#1F2A44" stroke-width="1.4"/>
+  <polyline points="15.5,24 19.5,24 21.5,18.5 24.5,29.5 27,21.5 28.8,24 32.5,24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+</symbol>
+<symbol id="server" viewBox="0 0 48 48">
+  <g stroke="#1F2A44" stroke-width="2" stroke-linejoin="round">
+    <rect x="6" y="4" width="36" height="12" rx="2.5" fill="#2F86A6"/>
+    <rect x="6" y="18" width="36" height="12" rx="2.5" fill="#3E9FBF"/>
+    <rect x="6" y="32" width="36" height="12" rx="2.5" fill="#2F86A6"/>
+  </g>
+  <g fill="#FFD23F" stroke="#1F2A44" stroke-width="0.9">
+    <circle cx="12.5" cy="10" r="2"/><circle cx="12.5" cy="24" r="2"/><circle cx="12.5" cy="38" r="2"/>
+  </g>
+  <g fill="#8BE28B" stroke="#1F2A44" stroke-width="0.9">
+    <circle cx="18.5" cy="10" r="2"/><circle cx="18.5" cy="24" r="2"/><circle cx="18.5" cy="38" r="2"/>
+  </g>
+  <g stroke="#D7EEF6" stroke-width="2.2" stroke-linecap="round">
+    <line x1="25" y1="10" x2="37" y2="10"/><line x1="25" y1="24" x2="37" y2="24"/><line x1="25" y1="38" x2="37" y2="38"/>
+  </g>
+</symbol>
+<symbol id="db" viewBox="0 0 48 48">
+  <path d="M8 11v24c0 3.6 6.3 6.5 14 6.5s14-2.9 14-6.5V11" fill="#58B97A" stroke="#1F2A44" stroke-width="2"/>
+  <path d="M8 19c0 3.6 6.3 6.5 14 6.5s14-2.9 14-6.5M8 27c0 3.6 6.3 6.5 14 6.5s14-2.9 14-6.5" fill="none" stroke="#1F2A44" stroke-width="1.5"/>
+  <ellipse cx="22" cy="11" rx="14" ry="6" fill="#8FDBA8" stroke="#1F2A44" stroke-width="2"/>
+  <path d="M33.5 32v-3.2a4.2 4.2 0 0 1 8.4 0V32" fill="none" stroke="#1F2A44" stroke-width="2"/>
+  <rect x="30.5" y="31.5" width="14.4" height="11.5" rx="2" fill="#FFD23F" stroke="#1F2A44" stroke-width="1.8"/>
+  <circle cx="37.7" cy="37.2" r="1.5" fill="#1F2A44"/>
+</symbol>
+<symbol id="bars" viewBox="0 0 48 48">
+  <g stroke="#1F2A44" stroke-width="1.6" stroke-linejoin="round">
+    <rect x="7" y="24" width="7.5" height="16" fill="#8DB8F2"/>
+    <rect x="16.8" y="10" width="7.5" height="30" fill="#1F6FD0"/>
+    <rect x="26.6" y="29" width="7.5" height="11" fill="#8DB8F2"/>
+    <rect x="36.4" y="18" width="7.5" height="22" fill="#1F6FD0"/>
+  </g>
+  <line x1="3.5" y1="41" x2="46" y2="41" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="round"/>
+</symbol>
+<symbol id="sliders" viewBox="0 0 48 48">
+  <g stroke="#1F2A44" stroke-width="2.4" stroke-linecap="round">
+    <line x1="5" y1="11" x2="43" y2="11"/><line x1="5" y1="24" x2="43" y2="24"/><line x1="5" y1="37" x2="43" y2="37"/>
+  </g>
+  <g fill="#E8731A" stroke="#1F2A44" stroke-width="1.8">
+    <circle cx="15" cy="11" r="5.2"/><circle cx="32" cy="24" r="5.2"/><circle cx="21" cy="37" r="5.2"/>
+  </g>
+</symbol>
+<symbol id="clock" viewBox="0 0 48 48">
+  <circle cx="24" cy="24" r="19.5" fill="#FFF4D2" stroke="#1F2A44" stroke-width="2.2"/>
+  <circle cx="24" cy="24" r="15" fill="#fff" stroke="#1F2A44" stroke-width="1.1"/>
+  <g stroke="#1F2A44" stroke-width="1.6" stroke-linecap="round">
+    <line x1="24" y1="10.5" x2="24" y2="13.5"/><line x1="24" y1="34.5" x2="24" y2="37.5"/>
+    <line x1="10.5" y1="24" x2="13.5" y2="24"/><line x1="34.5" y1="24" x2="37.5" y2="24"/>
+  </g>
+  <polyline points="24,14.5 24,24 31.5,28.5" fill="none" stroke="#1F2A44" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="24" cy="24" r="1.9" fill="#D99A00" stroke="#1F2A44" stroke-width="0.8"/>
+</symbol>
+<symbol id="badge" viewBox="0 0 48 48">
+  <path d="M17 2.5l7 8.5 7-8.5" fill="none" stroke="#2F86A6" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="9.5" y="11" width="29" height="33.5" rx="4" fill="#EAF0F7" stroke="#1F2A44" stroke-width="2"/>
+  <rect x="20" y="8" width="8" height="6" rx="1.5" fill="#4A5568" stroke="#1F2A44" stroke-width="1.4"/>
+  <circle cx="24" cy="23" r="4.3" fill="#6EA8FE" stroke="#1F2A44" stroke-width="1.5"/>
+  <path d="M15.5 34.5c1-5 4.3-6.6 8.5-6.6s7.5 1.6 8.5 6.6z" fill="#6EA8FE" stroke="#1F2A44" stroke-width="1.5" stroke-linejoin="round"/>
+  <line x1="15" y1="39.5" x2="33" y2="39.5" stroke="#1F2A44" stroke-width="1.7" stroke-linecap="round"/>
+</symbol>
+<symbol id="chip" viewBox="0 0 48 48">
+  <g stroke="#1F2A44" stroke-width="1.6" stroke-linecap="round">
+    <line x1="12" y1="42" x2="12" y2="46"/><line x1="19" y1="42" x2="19" y2="46"/><line x1="26" y1="42" x2="26" y2="46"/>
+    <line x1="2" y1="25" x2="6" y2="25"/><line x1="2" y1="32" x2="6" y2="32"/><line x1="2" y1="39" x2="6" y2="39"/>
+  </g>
+  <rect x="5.5" y="19.5" width="27" height="23" rx="3" fill="#56657F" stroke="#1F2A44" stroke-width="2"/>
+  <rect x="11" y="25" width="16" height="12" rx="1.5" fill="#B9C4D6" stroke="#1F2A44" stroke-width="1.2"/>
+  <g stroke-width="2.3" stroke-linecap="round" fill="none">
+    <path d="M19 31H42" stroke="#D83A34"/><path d="M19 31V6" stroke="#2E9E5B"/><path d="M19 31L37 14" stroke="#1F6FD0"/>
+  </g>
+  <path d="M46 31l-5.5-3v6z" fill="#D83A34"/><path d="M19 2l-3 5.5h6z" fill="#2E9E5B"/><path d="M40.3 10.8l-6 1.6 4.3 4.5z" fill="#1F6FD0"/>
+</symbol>
+<symbol id="labels" viewBox="0 0 48 48">
+  <rect x="5" y="5" width="38" height="38" rx="5.5" fill="#fff" stroke="#1F2A44" stroke-width="2"/>
+  <g stroke="#1F2A44" stroke-width="1.2">
+    <rect x="10" y="10.5" width="28" height="7.4" rx="3.7" fill="#7C8FE0"/>
+    <rect x="10" y="20.3" width="28" height="7.4" rx="3.7" fill="#4DB6AC"/>
+    <rect x="10" y="30.1" width="28" height="7.4" rx="3.7" fill="#F4B942"/>
+  </g>
+  <g fill="#fff"><circle cx="14.6" cy="14.2" r="1.7"/><circle cx="14.6" cy="24" r="1.7"/><circle cx="14.6" cy="33.8" r="1.7"/></g>
+</symbol>
+<symbol id="signal" viewBox="0 0 48 48">
+  <rect x="3.5" y="7" width="41" height="34" rx="4.5" fill="#fff" stroke="#1F2A44" stroke-width="2"/>
+  <g fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round">
+    <polyline points="7,15 11,13 14,18 17,11 20,17 24,14 27,19 30,12 34,16 37,13 41,15" stroke="#D83A34"/>
+    <polyline points="7,24 10,26 13,21 17,27 20,22 23,25 27,21 31,27 34,23 38,26 41,24" stroke="#2E9E5B"/>
+    <polyline points="7,33 11,35 14,30 18,34 21,31 25,36 28,31 32,34 35,30 38,34 41,33" stroke="#1F6FD0"/>
+  </g>
+</symbol>
+<symbol id="tag" viewBox="0 0 48 48">
+  <path d="M5 11.5h23.5L44 24 28.5 36.5H5z" fill="#DCE6F2" stroke="#1F2A44" stroke-width="2" stroke-linejoin="round"/>
+  <polyline points="11.5,24.5 16.5,29.5 25.5,18.5" fill="none" stroke="#2E9E5B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="34.5" cy="24" r="2.2" fill="#fff" stroke="#1F2A44" stroke-width="1.3"/>
+</symbol>
+<symbol id="lock" viewBox="0 0 48 48">
+  <path d="M14.5 22v-6.5a9.5 9.5 0 0 1 19 0V22" fill="none" stroke="#1F2A44" stroke-width="3.4"/>
+  <rect x="8.5" y="21" width="31" height="23" rx="4" fill="#FFD23F" stroke="#1F2A44" stroke-width="2.6"/>
+  <circle cx="24" cy="32.5" r="3" fill="#1F2A44"/>
+</symbol>
+<symbol id="bolt" viewBox="0 0 48 48">
+  <path d="M28 3L9 27h11l-3 18 21-26H26z" fill="currentColor" stroke="#1F2A44" stroke-width="2.2" stroke-linejoin="round"/>
+</symbol>
+<symbol id="nnS" viewBox="0 0 48 48"><line x1="10" y1="12" x2="24" y2="9" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="12" x2="24" y2="19" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="12" x2="24" y2="29" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="12" x2="24" y2="39" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="24" x2="24" y2="9" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="24" x2="24" y2="19" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="24" x2="24" y2="29" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="24" x2="24" y2="39" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="36" x2="24" y2="9" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="36" x2="24" y2="19" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="36" x2="24" y2="29" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="36" x2="24" y2="39" stroke="#7C8798" stroke-width="0.9"/><line x1="24" y1="9" x2="38" y2="17" stroke="#7C8798" stroke-width="0.9"/><line x1="24" y1="9" x2="38" y2="31" stroke="#7C8798" stroke-width="0.9"/><line x1="24" y1="19" x2="38" y2="17" stroke="#7C8798" stroke-width="0.9"/><line x1="24" y1="19" x2="38" y2="31" stroke="#7C8798" stroke-width="0.9"/><line x1="24" y1="29" x2="38" y2="17" stroke="#7C8798" stroke-width="0.9"/><line x1="24" y1="29" x2="38" y2="31" stroke="#7C8798" stroke-width="0.9"/><line x1="24" y1="39" x2="38" y2="17" stroke="#7C8798" stroke-width="0.9"/><line x1="24" y1="39" x2="38" y2="31" stroke="#7C8798" stroke-width="0.9"/><circle cx="10" cy="12" r="4.2" fill="#C9D1DC" stroke="#1F2A44" stroke-width="1.5"/><circle cx="10" cy="24" r="4.2" fill="#C9D1DC" stroke="#1F2A44" stroke-width="1.5"/><circle cx="10" cy="36" r="4.2" fill="#C9D1DC" stroke="#1F2A44" stroke-width="1.5"/><circle cx="24" cy="9" r="4.2" fill="#8E9AAD" stroke="#1F2A44" stroke-width="1.5"/><circle cx="24" cy="19" r="4.2" fill="#8E9AAD" stroke="#1F2A44" stroke-width="1.5"/><circle cx="24" cy="29" r="4.2" fill="#8E9AAD" stroke="#1F2A44" stroke-width="1.5"/><circle cx="24" cy="39" r="4.2" fill="#8E9AAD" stroke="#1F2A44" stroke-width="1.5"/><circle cx="38" cy="17" r="4.2" fill="#5E6B80" stroke="#1F2A44" stroke-width="1.5"/><circle cx="38" cy="31" r="4.2" fill="#5E6B80" stroke="#1F2A44" stroke-width="1.5"/></symbol><symbol id="nnP" viewBox="0 0 48 48"><line x1="10" y1="12" x2="24" y2="9" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="12" x2="24" y2="19" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="12" x2="24" y2="29" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="12" x2="24" y2="39" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="24" x2="24" y2="9" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="24" x2="24" y2="19" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="24" x2="24" y2="29" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="24" x2="24" y2="39" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="36" x2="24" y2="9" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="36" x2="24" y2="19" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="36" x2="24" y2="29" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="36" x2="24" y2="39" stroke="#7C8798" stroke-width="0.9"/><line x1="24" y1="9" x2="38" y2="17" stroke="#7B4FB8" stroke-width="0.9"/><line x1="24" y1="9" x2="38" y2="31" stroke="#7B4FB8" stroke-width="0.9"/><line x1="24" y1="19" x2="38" y2="17" stroke="#7B4FB8" stroke-width="0.9"/><line x1="24" y1="19" x2="38" y2="31" stroke="#7B4FB8" stroke-width="0.9"/><line x1="24" y1="29" x2="38" y2="17" stroke="#7B4FB8" stroke-width="0.9"/><line x1="24" y1="29" x2="38" y2="31" stroke="#7B4FB8" stroke-width="0.9"/><line x1="24" y1="39" x2="38" y2="17" stroke="#7B4FB8" stroke-width="0.9"/><line x1="24" y1="39" x2="38" y2="31" stroke="#7B4FB8" stroke-width="0.9"/><circle cx="10" cy="12" r="4.2" fill="#C9D1DC" stroke="#1F2A44" stroke-width="1.5"/><circle cx="10" cy="24" r="4.2" fill="#C9D1DC" stroke="#1F2A44" stroke-width="1.5"/><circle cx="10" cy="36" r="4.2" fill="#C9D1DC" stroke="#1F2A44" stroke-width="1.5"/><circle cx="24" cy="9" r="4.2" fill="#8E9AAD" stroke="#1F2A44" stroke-width="1.5"/><circle cx="24" cy="19" r="4.2" fill="#8E9AAD" stroke="#1F2A44" stroke-width="1.5"/><circle cx="24" cy="29" r="4.2" fill="#8E9AAD" stroke="#1F2A44" stroke-width="1.5"/><circle cx="24" cy="39" r="4.2" fill="#8E9AAD" stroke="#1F2A44" stroke-width="1.5"/><circle cx="38" cy="17" r="4.2" fill="#A77BE0" stroke="#1F2A44" stroke-width="1.5"/><circle cx="38" cy="31" r="4.2" fill="#A77BE0" stroke="#1F2A44" stroke-width="1.5"/></symbol></defs>
+<rect width="516" height="240" fill="#fff"/>
+<rect x="4.00" y="8.00" width="248.00" height="108.00" fill="#fff" stroke="#1F2A44" stroke-width="1.10"/>
+<text x="11.0" y="21.0" font-family="Times New Roman, Times, serif" font-size="9.0" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">(a) Window roles in one 4-h block</text>
+<use href="#watch" x="11.0" y="33.0" width="26.0" height="26.0"/>
+<line x1="39.0" y1="46.0" x2="48.8" y2="46.0" stroke="#4A5568" stroke-width="1.30"/>
+<polygon points="54.0,46.0 48.8,48.3 48.8,43.7" fill="#4A5568"/>
+<rect x="56.00" y="33.00" width="65.80" height="26.00" fill="#2E9E5B" stroke="#1F2A44" stroke-width="0.90"/>
+<text x="88.9" y="44.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#fff">Adaptation</text>
+<text x="88.9" y="54.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#fff">35%</text>
+<rect x="121.80" y="33.00" width="47.00" height="26.00" fill="#BFE5CC" stroke="#1F2A44" stroke-width="0.90"/>
+<text x="145.3" y="44.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">Selection</text>
+<text x="145.3" y="54.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">25%</text>
+<rect x="168.80" y="33.00" width="75.20" height="26.00" fill="#E3E8EF" stroke="#1F2A44" stroke-width="0.90"/>
+<text x="206.4" y="44.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">Deployment</text>
+<text x="206.4" y="54.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">40%</text>
+<path d="M168.8 59.0 L62.0 80.0 M244.0 59.0 L218.0 80.0" stroke="#6B778C" stroke-width="0.8" stroke-dasharray="3 2.5" fill="none"/>
+<rect x="62.00" y="80.00" width="39.00" height="15.00" fill="#fff" stroke="#1F2A44" stroke-width="0.90"/>
+<text x="81.5" y="90.5" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">Visible</text>
+<rect x="101.00" y="80.00" width="39.00" height="15.00" fill="#22B2E8" stroke="#1F2A44" stroke-width="0.90"/>
+<text x="120.5" y="90.5" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#fff">Scoring</text>
+<rect x="140.00" y="80.00" width="39.00" height="15.00" fill="#fff" stroke="#1F2A44" stroke-width="0.90"/>
+<text x="159.5" y="90.5" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">Visible</text>
+<rect x="179.00" y="80.00" width="39.00" height="15.00" fill="#22B2E8" stroke="#1F2A44" stroke-width="0.90"/>
+<text x="198.5" y="90.5" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#fff">Scoring</text>
+<circle cx="226.0" cy="87.5" r="1.2" fill="#1F2A44"/>
+<circle cx="231.0" cy="87.5" r="1.2" fill="#1F2A44"/>
+<circle cx="236.0" cy="87.5" r="1.2" fill="#1F2A44"/>
+<text x="140.0" y="108.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">Alternating blocks of 30 windows</text>
+<rect x="260.00" y="8.00" width="252.00" height="108.00" fill="#fff" stroke="#1F2A44" stroke-width="1.10"/>
+<text x="267.0" y="21.0" font-family="Times New Roman, Times, serif" font-size="9.0" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">(b) Same-day replay on later windows</text>
+<text x="266.0" y="47.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Early-only</text>
+<rect x="320.00" y="37.00" width="184.00" height="14.00" fill="#fff" stroke="#9AA5B5" stroke-width="0.70"/>
+<rect x="320.00" y="37.00" width="84.33" height="14.00" fill="#2E9E5B" stroke="#1F2A44" stroke-width="0.90"/>
+<text x="362.2" y="47.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#fff">Fitting / selection</text>
+<rect x="430.40" y="37.00" width="12.27" height="14.00" fill="#22B2E8" stroke="#1F2A44" stroke-width="0.90"/>
+<rect x="461.07" y="37.00" width="12.27" height="14.00" fill="#22B2E8" stroke="#1F2A44" stroke-width="0.90"/>
+<rect x="491.73" y="37.00" width="12.27" height="14.00" fill="#22B2E8" stroke="#1F2A44" stroke-width="0.90"/>
+<text x="266.0" y="71.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">All-period</text>
+<rect x="320.00" y="61.00" width="184.00" height="14.00" fill="#fff" stroke="#9AA5B5" stroke-width="0.70"/>
+<rect x="320.00" y="61.00" width="84.33" height="14.00" fill="#2E9E5B" stroke="#1F2A44" stroke-width="0.90"/>
+<text x="362.2" y="71.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#fff">Fitting / selection</text>
+<rect x="412.00" y="61.00" width="18.40" height="14.00" fill="#2E9E5B" stroke="#1F2A44" stroke-width="0.90"/>
+<rect x="430.40" y="61.00" width="12.27" height="14.00" fill="#22B2E8" stroke="#1F2A44" stroke-width="0.90"/>
+<rect x="442.67" y="61.00" width="18.40" height="14.00" fill="#2E9E5B" stroke="#1F2A44" stroke-width="0.90"/>
+<rect x="461.07" y="61.00" width="12.27" height="14.00" fill="#22B2E8" stroke="#1F2A44" stroke-width="0.90"/>
+<rect x="473.33" y="61.00" width="18.40" height="14.00" fill="#2E9E5B" stroke="#1F2A44" stroke-width="0.90"/>
+<rect x="491.73" y="61.00" width="12.27" height="14.00" fill="#22B2E8" stroke="#1F2A44" stroke-width="0.90"/>
+<g color="#D99A00">
+<use href="#bolt" x="306.0" y="39.0" width="10.0" height="10.0"/>
+</g>
+<line x1="404.33" y1="31" x2="404.33" y2="84" stroke="#1F2A44" stroke-width="0.8" stroke-dasharray="3 2"/>
+<line x1="412.00" y1="31" x2="412.00" y2="84" stroke="#1F2A44" stroke-width="0.8" stroke-dasharray="3 2"/>
+<text x="402.3" y="31.0" font-family="Times New Roman, Times, serif" font-size="8.0" font-weight="normal" font-style="normal" text-anchor="end" fill="#111">11 h</text>
+<text x="414.0" y="31.0" font-family="Times New Roman, Times, serif" font-size="8.0" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">12 h</text>
+<line x1="320.0" y1="84.0" x2="504.8" y2="84.0" stroke="#1F2A44" stroke-width="0.90"/>
+<polygon points="510.0,84.0 504.8,86.3 504.8,81.7" fill="#1F2A44"/>
+<text x="320.0" y="94.0" font-family="Times New Roman, Times, serif" font-size="8.0" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">0 h</text>
+<text x="422.0" y="94.0" font-family="Times New Roman, Times, serif" font-size="8.0" font-weight="normal" font-style="normal" text-anchor="middle" fill="#111">Hours from first retained-class window</text>
+<rect x="288.00" y="101.50" width="9.00" height="7.50" fill="#22B2E8" stroke="#1F2A44" stroke-width="0.90"/>
+<text x="301.0" y="108.5" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Same scoring pool: 149 users, 80,004 windows</text>
+<rect x="4.00" y="124.00" width="508.00" height="90.00" fill="#fff" stroke="#1F2A44" stroke-width="1.10"/>
+<text x="11.0" y="137.0" font-family="Times New Roman, Times, serif" font-size="9.0" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">(c) Paired sensing comparisons</text>
+<g color="#B3261E">
+<use href="#bolt" x="86.0" y="179.5" width="10.0" height="10.0"/>
+</g>
+<g color="#B3261E">
+<use href="#bolt" x="372.0" y="151.5" width="10.0" height="10.0"/>
+</g>
+<rect x="160.00" y="146.00" width="40.00" height="52.00" fill="#22B2E8" stroke="#22B2E8" stroke-width="0.90" fill-opacity="0.22"/>
+<use href="#watch" x="13.0" y="148.0" width="22.0" height="22.0"/>
+<text x="38.0" y="162.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Left wrist</text>
+<use href="#watch" x="13.0" y="174.0" width="22.0" height="22.0"/>
+<text x="38.0" y="188.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Right wrist</text>
+<polyline points="98.0,155.19 99.5,155.56 101.0,156.50 102.5,156.50 104.0,155.76 105.5,155.59 106.9,156.46 108.4,157.23 109.9,156.65 111.4,155.20 112.9,154.77 114.4,156.55 115.9,159.51 117.4,161.51 118.9,161.54 120.4,160.60 121.9,160.14 123.3,160.17 124.8,159.49 126.3,157.57 127.8,155.64 129.3,155.37 130.8,156.85 132.3,158.24 133.8,157.83 135.3,155.89 136.8,154.28 138.3,154.23 139.7,155.14 141.2,155.68 142.7,155.78 144.2,156.69 145.7,159.23 147.2,162.31 148.7,163.86 150.2,163.11 151.7,161.47 153.2,160.92 154.7,161.84 156.1,162.85 157.6,162.74 159.1,161.95 160.6,161.79 162.1,162.44 163.6,162.51 165.1,160.72 166.6,157.69 168.1,155.60 169.6,155.83 171.1,157.60 172.5,159.01 174.0,159.26 175.5,159.30 177.0,160.23 178.5,161.61 180.0,161.98 181.5,160.84 183.0,159.58 184.5,160.00 186.0,162.16 187.5,164.18 188.9,164.30 190.4,162.70 191.9,160.97 193.4,160.07 194.9,159.26 196.4,157.47 197.9,155.09 199.4,153.82 200.9,154.66 202.4,156.54 203.9,157.33 205.3,156.23 206.8,154.55 208.3,154.07 209.8,155.05 211.3,156.18 212.8,156.56 214.3,156.86 215.8,158.35 217.3,160.92 218.8,162.75 220.3,162.28 221.7,160.00 223.2,158.00 224.7,157.66 226.2,158.34 227.7,158.45 229.2,157.58 230.7,156.87 232.2,157.27 233.7,158.09 235.2,157.71 236.7,155.73 238.1,153.76 239.6,153.78 241.1,156.00 242.6,158.67 244.1,160.18 245.6,160.67 247.1,161.43 248.6,162.88 250.1,163.92 251.6,163.34 253.1,161.70 254.5,160.90 256.0,162.04 257.5,164.02 259.0,164.77 260.5,163.47 262.0,161.34" fill="none" stroke="#4A5568" stroke-width="1.15" stroke-linejoin="round"/>
+<polyline points="98.0,188.81 99.5,188.44 101.0,187.50 102.5,187.50 104.0,188.24 105.5,188.41 106.9,187.54 108.4,186.77 109.9,187.35 111.4,188.80 112.9,189.23 114.4,187.45 115.9,184.49 117.4,182.49 118.9,182.46 120.4,183.40 121.9,183.86 123.3,183.83 124.8,184.51 126.3,186.43 127.8,188.36 129.3,188.63 130.8,187.15 132.3,185.76 133.8,186.17 135.3,188.11 136.8,189.72 138.3,189.77 139.7,188.86 141.2,188.32 142.7,188.22 144.2,187.31 145.7,184.77 147.2,181.69 148.7,180.14 150.2,180.89 151.7,182.53 153.2,183.08 154.7,182.16 156.1,181.15 157.6,181.26 159.1,182.05 160.6,182.21 162.1,181.56 163.6,181.49 165.1,183.28 166.6,186.31 168.1,188.40 169.6,188.17 171.1,186.40 172.5,184.99 174.0,184.74 175.5,184.70 177.0,183.77 178.5,182.39 180.0,182.02 181.5,183.16 183.0,184.42 184.5,184.00 186.0,181.84 187.5,179.82 188.9,179.70 190.4,181.30 191.9,183.03 193.4,183.93 194.9,184.74 196.4,186.53 197.9,188.91 199.4,190.18 200.9,189.34 202.4,187.46 203.9,186.67 205.3,187.77 206.8,189.45 208.3,189.93 209.8,188.95 211.3,187.82 212.8,187.44 214.3,187.14 215.8,185.65 217.3,183.08 218.8,181.25 220.3,181.72 221.7,184.00 223.2,186.00 224.7,186.34 226.2,185.66 227.7,185.55 229.2,186.42 230.7,187.13 232.2,186.73 233.7,185.91 235.2,186.29 236.7,188.27 238.1,190.24 239.6,190.22 241.1,188.00 242.6,185.33 244.1,183.82 245.6,183.33 247.1,182.57 248.6,181.12 250.1,180.08 251.6,180.66 253.1,182.30 254.5,183.10 256.0,181.96 257.5,179.98 259.0,179.23 260.5,180.53 262.0,182.66" fill="none" stroke="#B3261E" stroke-width="1.15" stroke-linejoin="round"/>
+<text x="180.0" y="208.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">Same user, label and time window</text>
+<line x1="276" y1="130" x2="276" y2="208" stroke="#9AA5B5" stroke-width="0.8" stroke-dasharray="3 2.5"/>
+<circle cx="322" cy="172" r="21" fill="#F4F6F9" stroke="#1F2A44" stroke-width="1.6"/>
+<circle cx="322" cy="172" r="3.6" fill="#fff" stroke="#1F2A44" stroke-width="1.1"/>
+<circle cx="322" cy="172" r="1.2" fill="#1F2A44"/>
+<text x="322.0" y="185.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111"><tspan font-style="italic">x</tspan></text>
+<g transform="rotate(0.0 322 172)"><rect x="311.0" y="141.8" width="22" height="8.5" rx="2.5" fill="#C9D1DC" stroke="#1F2A44" stroke-width="1.5" stroke-dasharray="2.5 2"/><rect x="316.0" y="144.4" width="12" height="3.2" rx="1" fill="#22B2E8" stroke="#1F2A44" stroke-width="0.7"/></g>
+<g transform="rotate(60.0 322 172)"><rect x="311.0" y="141.8" width="22" height="8.5" rx="2.5" fill="#4A5568" stroke="#1F2A44" stroke-width="1.5"/><rect x="316.0" y="144.4" width="12" height="3.2" rx="1" fill="#22B2E8" stroke="#1F2A44" stroke-width="0.7"/></g>
+<path d="M327.01 136.35 A36 36 0 0 1 350.37 149.84" fill="none" stroke="#B3261E" stroke-width="1.4"/>
+<polygon points="353.75,154.17 352.34,148.30 348.40,151.38" fill="#B3261E"/>
+<text x="345.3" y="137.7" font-family="Times New Roman, Times, serif" font-size="9.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B3261E"><tspan font-style="italic">&#952;</tspan></text>
+<text x="322.0" y="209.0" font-family="Times New Roman, Times, serif" font-size="8.0" font-weight="normal" font-style="normal" text-anchor="middle" fill="#111">Wrist cross-section</text>
+<text x="385.0" y="160.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Rotate recorded sensor axes</text>
+<text x="385.0" y="172.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Windows and labels stay fixed</text>
+<text x="385.0" y="184.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#111"><tspan font-style="italic">x</tspan>: forearm axis (dose rotation)</text>
+<rect x="8.00" y="221.50" width="10.00" height="8.00" fill="#2E9E5B" stroke="#1F2A44" stroke-width="0.90"/>
+<text x="22.0" y="229.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Adaptation / fitting</text>
+<rect x="106.00" y="221.50" width="10.00" height="8.00" fill="#BFE5CC" stroke="#1F2A44" stroke-width="0.90"/>
+<text x="120.0" y="229.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Setting selection</text>
+<rect x="192.00" y="221.50" width="10.00" height="8.00" fill="#E3E8EF" stroke="#1F2A44" stroke-width="0.90"/>
+<text x="206.0" y="229.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Deployment</text>
+<rect x="259.00" y="221.50" width="10.00" height="8.00" fill="#22B2E8" stroke="#1F2A44" stroke-width="0.90"/>
+<text x="273.0" y="229.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Scoring</text>
+<rect x="309.00" y="221.50" width="10.00" height="8.00" fill="#fff" stroke="#1F2A44" stroke-width="0.90"/>
+<text x="323.0" y="229.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Visible</text>
+<g color="#D99A00">
+<use href="#bolt" x="356.0" y="220.5" width="10.0" height="10.0"/>
+</g>
+<text x="367.0" y="229.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Time mismatch</text>
+<g color="#B3261E">
+<use href="#bolt" x="431.0" y="220.5" width="10.0" height="10.0"/>
+</g>
+<text x="442.0" y="229.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Sensing change</text>
+</svg>

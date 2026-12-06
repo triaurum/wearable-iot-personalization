@@ -1,0 +1,241 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="516pt" height="256pt" viewBox="0 0 516 256">
+<defs>
+<symbol id="watch" viewBox="0 0 48 48">
+  <path d="M17 2.5h14l2.2 10h-18.4z" fill="#4A5568" stroke="#1F2A44" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M14.8 35.5h18.4l-2.2 10h-14z" fill="#4A5568" stroke="#1F2A44" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="38" y="20.5" width="3.6" height="7" rx="1.2" fill="#4A5568" stroke="#1F2A44" stroke-width="1.4"/>
+  <rect x="9.5" y="10.5" width="29" height="27" rx="7.5" fill="#EAF0F7" stroke="#1F2A44" stroke-width="2"/>
+  <rect x="13.5" y="14.5" width="21" height="19" rx="4.5" fill="#22B2E8" stroke="#1F2A44" stroke-width="1.4"/>
+  <polyline points="15.5,24 19.5,24 21.5,18.5 24.5,29.5 27,21.5 28.8,24 32.5,24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+</symbol>
+<symbol id="server" viewBox="0 0 48 48">
+  <g stroke="#1F2A44" stroke-width="2" stroke-linejoin="round">
+    <rect x="6" y="4" width="36" height="12" rx="2.5" fill="#2F86A6"/>
+    <rect x="6" y="18" width="36" height="12" rx="2.5" fill="#3E9FBF"/>
+    <rect x="6" y="32" width="36" height="12" rx="2.5" fill="#2F86A6"/>
+  </g>
+  <g fill="#FFD23F" stroke="#1F2A44" stroke-width="0.9">
+    <circle cx="12.5" cy="10" r="2"/><circle cx="12.5" cy="24" r="2"/><circle cx="12.5" cy="38" r="2"/>
+  </g>
+  <g fill="#8BE28B" stroke="#1F2A44" stroke-width="0.9">
+    <circle cx="18.5" cy="10" r="2"/><circle cx="18.5" cy="24" r="2"/><circle cx="18.5" cy="38" r="2"/>
+  </g>
+  <g stroke="#D7EEF6" stroke-width="2.2" stroke-linecap="round">
+    <line x1="25" y1="10" x2="37" y2="10"/><line x1="25" y1="24" x2="37" y2="24"/><line x1="25" y1="38" x2="37" y2="38"/>
+  </g>
+</symbol>
+<symbol id="db" viewBox="0 0 48 48">
+  <path d="M8 11v24c0 3.6 6.3 6.5 14 6.5s14-2.9 14-6.5V11" fill="#58B97A" stroke="#1F2A44" stroke-width="2"/>
+  <path d="M8 19c0 3.6 6.3 6.5 14 6.5s14-2.9 14-6.5M8 27c0 3.6 6.3 6.5 14 6.5s14-2.9 14-6.5" fill="none" stroke="#1F2A44" stroke-width="1.5"/>
+  <ellipse cx="22" cy="11" rx="14" ry="6" fill="#8FDBA8" stroke="#1F2A44" stroke-width="2"/>
+  <path d="M33.5 32v-3.2a4.2 4.2 0 0 1 8.4 0V32" fill="none" stroke="#1F2A44" stroke-width="2"/>
+  <rect x="30.5" y="31.5" width="14.4" height="11.5" rx="2" fill="#FFD23F" stroke="#1F2A44" stroke-width="1.8"/>
+  <circle cx="37.7" cy="37.2" r="1.5" fill="#1F2A44"/>
+</symbol>
+<symbol id="bars" viewBox="0 0 48 48">
+  <g stroke="#1F2A44" stroke-width="1.6" stroke-linejoin="round">
+    <rect x="7" y="24" width="7.5" height="16" fill="#8DB8F2"/>
+    <rect x="16.8" y="10" width="7.5" height="30" fill="#1F6FD0"/>
+    <rect x="26.6" y="29" width="7.5" height="11" fill="#8DB8F2"/>
+    <rect x="36.4" y="18" width="7.5" height="22" fill="#1F6FD0"/>
+  </g>
+  <line x1="3.5" y1="41" x2="46" y2="41" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="round"/>
+</symbol>
+<symbol id="sliders" viewBox="0 0 48 48">
+  <g stroke="#1F2A44" stroke-width="2.4" stroke-linecap="round">
+    <line x1="5" y1="11" x2="43" y2="11"/><line x1="5" y1="24" x2="43" y2="24"/><line x1="5" y1="37" x2="43" y2="37"/>
+  </g>
+  <g fill="#E8731A" stroke="#1F2A44" stroke-width="1.8">
+    <circle cx="15" cy="11" r="5.2"/><circle cx="32" cy="24" r="5.2"/><circle cx="21" cy="37" r="5.2"/>
+  </g>
+</symbol>
+<symbol id="clock" viewBox="0 0 48 48">
+  <circle cx="24" cy="24" r="19.5" fill="#FFF4D2" stroke="#1F2A44" stroke-width="2.2"/>
+  <circle cx="24" cy="24" r="15" fill="#fff" stroke="#1F2A44" stroke-width="1.1"/>
+  <g stroke="#1F2A44" stroke-width="1.6" stroke-linecap="round">
+    <line x1="24" y1="10.5" x2="24" y2="13.5"/><line x1="24" y1="34.5" x2="24" y2="37.5"/>
+    <line x1="10.5" y1="24" x2="13.5" y2="24"/><line x1="34.5" y1="24" x2="37.5" y2="24"/>
+  </g>
+  <polyline points="24,14.5 24,24 31.5,28.5" fill="none" stroke="#1F2A44" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="24" cy="24" r="1.9" fill="#D99A00" stroke="#1F2A44" stroke-width="0.8"/>
+</symbol>
+<symbol id="badge" viewBox="0 0 48 48">
+  <path d="M17 2.5l7 8.5 7-8.5" fill="none" stroke="#2F86A6" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="9.5" y="11" width="29" height="33.5" rx="4" fill="#EAF0F7" stroke="#1F2A44" stroke-width="2"/>
+  <rect x="20" y="8" width="8" height="6" rx="1.5" fill="#4A5568" stroke="#1F2A44" stroke-width="1.4"/>
+  <circle cx="24" cy="23" r="4.3" fill="#6EA8FE" stroke="#1F2A44" stroke-width="1.5"/>
+  <path d="M15.5 34.5c1-5 4.3-6.6 8.5-6.6s7.5 1.6 8.5 6.6z" fill="#6EA8FE" stroke="#1F2A44" stroke-width="1.5" stroke-linejoin="round"/>
+  <line x1="15" y1="39.5" x2="33" y2="39.5" stroke="#1F2A44" stroke-width="1.7" stroke-linecap="round"/>
+</symbol>
+<symbol id="chip" viewBox="0 0 48 48">
+  <g stroke="#1F2A44" stroke-width="1.6" stroke-linecap="round">
+    <line x1="12" y1="42" x2="12" y2="46"/><line x1="19" y1="42" x2="19" y2="46"/><line x1="26" y1="42" x2="26" y2="46"/>
+    <line x1="2" y1="25" x2="6" y2="25"/><line x1="2" y1="32" x2="6" y2="32"/><line x1="2" y1="39" x2="6" y2="39"/>
+  </g>
+  <rect x="5.5" y="19.5" width="27" height="23" rx="3" fill="#56657F" stroke="#1F2A44" stroke-width="2"/>
+  <rect x="11" y="25" width="16" height="12" rx="1.5" fill="#B9C4D6" stroke="#1F2A44" stroke-width="1.2"/>
+  <g stroke-width="2.3" stroke-linecap="round" fill="none">
+    <path d="M19 31H42" stroke="#D83A34"/><path d="M19 31V6" stroke="#2E9E5B"/><path d="M19 31L37 14" stroke="#1F6FD0"/>
+  </g>
+  <path d="M46 31l-5.5-3v6z" fill="#D83A34"/><path d="M19 2l-3 5.5h6z" fill="#2E9E5B"/><path d="M40.3 10.8l-6 1.6 4.3 4.5z" fill="#1F6FD0"/>
+</symbol>
+<symbol id="labels" viewBox="0 0 48 48">
+  <rect x="5" y="5" width="38" height="38" rx="5.5" fill="#fff" stroke="#1F2A44" stroke-width="2"/>
+  <g stroke="#1F2A44" stroke-width="1.2">
+    <rect x="10" y="10.5" width="28" height="7.4" rx="3.7" fill="#7C8FE0"/>
+    <rect x="10" y="20.3" width="28" height="7.4" rx="3.7" fill="#4DB6AC"/>
+    <rect x="10" y="30.1" width="28" height="7.4" rx="3.7" fill="#F4B942"/>
+  </g>
+  <g fill="#fff"><circle cx="14.6" cy="14.2" r="1.7"/><circle cx="14.6" cy="24" r="1.7"/><circle cx="14.6" cy="33.8" r="1.7"/></g>
+</symbol>
+<symbol id="signal" viewBox="0 0 48 48">
+  <rect x="3.5" y="7" width="41" height="34" rx="4.5" fill="#fff" stroke="#1F2A44" stroke-width="2"/>
+  <g fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round">
+    <polyline points="7,15 11,13 14,18 17,11 20,17 24,14 27,19 30,12 34,16 37,13 41,15" stroke="#D83A34"/>
+    <polyline points="7,24 10,26 13,21 17,27 20,22 23,25 27,21 31,27 34,23 38,26 41,24" stroke="#2E9E5B"/>
+    <polyline points="7,33 11,35 14,30 18,34 21,31 25,36 28,31 32,34 35,30 38,34 41,33" stroke="#1F6FD0"/>
+  </g>
+</symbol>
+<symbol id="tag" viewBox="0 0 48 48">
+  <path d="M5 11.5h23.5L44 24 28.5 36.5H5z" fill="#DCE6F2" stroke="#1F2A44" stroke-width="2" stroke-linejoin="round"/>
+  <polyline points="11.5,24.5 16.5,29.5 25.5,18.5" fill="none" stroke="#2E9E5B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="34.5" cy="24" r="2.2" fill="#fff" stroke="#1F2A44" stroke-width="1.3"/>
+</symbol>
+<symbol id="lock" viewBox="0 0 48 48">
+  <path d="M14.5 22v-6.5a9.5 9.5 0 0 1 19 0V22" fill="none" stroke="#1F2A44" stroke-width="3.4"/>
+  <rect x="8.5" y="21" width="31" height="23" rx="4" fill="#FFD23F" stroke="#1F2A44" stroke-width="2.6"/>
+  <circle cx="24" cy="32.5" r="3" fill="#1F2A44"/>
+</symbol>
+<symbol id="bolt" viewBox="0 0 48 48">
+  <path d="M28 3L9 27h11l-3 18 21-26H26z" fill="currentColor" stroke="#1F2A44" stroke-width="2.2" stroke-linejoin="round"/>
+</symbol>
+<symbol id="nnS" viewBox="0 0 48 48"><line x1="10" y1="12" x2="24" y2="9" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="12" x2="24" y2="19" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="12" x2="24" y2="29" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="12" x2="24" y2="39" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="24" x2="24" y2="9" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="24" x2="24" y2="19" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="24" x2="24" y2="29" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="24" x2="24" y2="39" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="36" x2="24" y2="9" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="36" x2="24" y2="19" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="36" x2="24" y2="29" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="36" x2="24" y2="39" stroke="#7C8798" stroke-width="0.9"/><line x1="24" y1="9" x2="38" y2="17" stroke="#7C8798" stroke-width="0.9"/><line x1="24" y1="9" x2="38" y2="31" stroke="#7C8798" stroke-width="0.9"/><line x1="24" y1="19" x2="38" y2="17" stroke="#7C8798" stroke-width="0.9"/><line x1="24" y1="19" x2="38" y2="31" stroke="#7C8798" stroke-width="0.9"/><line x1="24" y1="29" x2="38" y2="17" stroke="#7C8798" stroke-width="0.9"/><line x1="24" y1="29" x2="38" y2="31" stroke="#7C8798" stroke-width="0.9"/><line x1="24" y1="39" x2="38" y2="17" stroke="#7C8798" stroke-width="0.9"/><line x1="24" y1="39" x2="38" y2="31" stroke="#7C8798" stroke-width="0.9"/><circle cx="10" cy="12" r="4.2" fill="#C9D1DC" stroke="#1F2A44" stroke-width="1.5"/><circle cx="10" cy="24" r="4.2" fill="#C9D1DC" stroke="#1F2A44" stroke-width="1.5"/><circle cx="10" cy="36" r="4.2" fill="#C9D1DC" stroke="#1F2A44" stroke-width="1.5"/><circle cx="24" cy="9" r="4.2" fill="#8E9AAD" stroke="#1F2A44" stroke-width="1.5"/><circle cx="24" cy="19" r="4.2" fill="#8E9AAD" stroke="#1F2A44" stroke-width="1.5"/><circle cx="24" cy="29" r="4.2" fill="#8E9AAD" stroke="#1F2A44" stroke-width="1.5"/><circle cx="24" cy="39" r="4.2" fill="#8E9AAD" stroke="#1F2A44" stroke-width="1.5"/><circle cx="38" cy="17" r="4.2" fill="#5E6B80" stroke="#1F2A44" stroke-width="1.5"/><circle cx="38" cy="31" r="4.2" fill="#5E6B80" stroke="#1F2A44" stroke-width="1.5"/></symbol><symbol id="nnP" viewBox="0 0 48 48"><line x1="10" y1="12" x2="24" y2="9" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="12" x2="24" y2="19" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="12" x2="24" y2="29" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="12" x2="24" y2="39" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="24" x2="24" y2="9" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="24" x2="24" y2="19" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="24" x2="24" y2="29" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="24" x2="24" y2="39" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="36" x2="24" y2="9" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="36" x2="24" y2="19" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="36" x2="24" y2="29" stroke="#7C8798" stroke-width="0.9"/><line x1="10" y1="36" x2="24" y2="39" stroke="#7C8798" stroke-width="0.9"/><line x1="24" y1="9" x2="38" y2="17" stroke="#7B4FB8" stroke-width="0.9"/><line x1="24" y1="9" x2="38" y2="31" stroke="#7B4FB8" stroke-width="0.9"/><line x1="24" y1="19" x2="38" y2="17" stroke="#7B4FB8" stroke-width="0.9"/><line x1="24" y1="19" x2="38" y2="31" stroke="#7B4FB8" stroke-width="0.9"/><line x1="24" y1="29" x2="38" y2="17" stroke="#7B4FB8" stroke-width="0.9"/><line x1="24" y1="29" x2="38" y2="31" stroke="#7B4FB8" stroke-width="0.9"/><line x1="24" y1="39" x2="38" y2="17" stroke="#7B4FB8" stroke-width="0.9"/><line x1="24" y1="39" x2="38" y2="31" stroke="#7B4FB8" stroke-width="0.9"/><circle cx="10" cy="12" r="4.2" fill="#C9D1DC" stroke="#1F2A44" stroke-width="1.5"/><circle cx="10" cy="24" r="4.2" fill="#C9D1DC" stroke="#1F2A44" stroke-width="1.5"/><circle cx="10" cy="36" r="4.2" fill="#C9D1DC" stroke="#1F2A44" stroke-width="1.5"/><circle cx="24" cy="9" r="4.2" fill="#8E9AAD" stroke="#1F2A44" stroke-width="1.5"/><circle cx="24" cy="19" r="4.2" fill="#8E9AAD" stroke="#1F2A44" stroke-width="1.5"/><circle cx="24" cy="29" r="4.2" fill="#8E9AAD" stroke="#1F2A44" stroke-width="1.5"/><circle cx="24" cy="39" r="4.2" fill="#8E9AAD" stroke="#1F2A44" stroke-width="1.5"/><circle cx="38" cy="17" r="4.2" fill="#A77BE0" stroke="#1F2A44" stroke-width="1.5"/><circle cx="38" cy="31" r="4.2" fill="#A77BE0" stroke="#1F2A44" stroke-width="1.5"/></symbol></defs>
+<rect width="516" height="256" fill="#fff"/>
+<rect x="4" y="10" width="324" height="186" fill="#fff" stroke="#1F2A44" stroke-width="1.1"/>
+<text x="88.0" y="23.0" font-family="Times New Roman, Times, serif" font-size="9.0" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">Federated Server</text>
+<use href="#server" x="67.0" y="28.0" width="42.0" height="42.0"/>
+<use href="#nnS" x="33.0" y="36.0" width="26.0" height="26.0"/>
+<line x1="72.1" y1="70.4" x2="32.3" y2="99.4" stroke="#4A5568" stroke-width="1.30"/>
+<polygon points="28.1,102.4 31.0,97.5 33.7,101.2" fill="#4A5568"/>
+<line x1="31.9" y1="107.6" x2="71.7" y2="78.6" stroke="#D6247A" stroke-width="1.30" stroke-dasharray="4 2.5"/>
+<polygon points="75.9,75.6 73.0,80.5 70.3,76.8" fill="#D6247A"/>
+<use href="#watch" x="11.0" y="106.0" width="30.0" height="30.0"/>
+<text x="26.0" y="147.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">Device 1</text>
+<line x1="82.2" y1="71.5" x2="67.6" y2="98.9" stroke="#4A5568" stroke-width="1.30"/>
+<polygon points="65.2,103.5 65.6,97.8 69.6,100.0" fill="#4A5568"/>
+<line x1="70.8" y1="106.5" x2="85.4" y2="79.1" stroke="#D6247A" stroke-width="1.30" stroke-dasharray="4 2.5"/>
+<polygon points="87.8,74.5 87.4,80.2 83.4,78.0" fill="#D6247A"/>
+<use href="#watch" x="49.0" y="106.0" width="30.0" height="30.0"/>
+<text x="64.0" y="147.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">Device 2</text>
+<line x1="94.0" y1="74.2" x2="105.1" y2="101.4" stroke="#4A5568" stroke-width="1.30"/>
+<polygon points="107.0,106.2 102.9,102.3 107.2,100.5" fill="#4A5568"/>
+<line x1="113.0" y1="103.8" x2="101.9" y2="76.6" stroke="#D6247A" stroke-width="1.30" stroke-dasharray="4 2.5"/>
+<polygon points="100.0,71.8 104.1,75.7 99.8,77.5" fill="#D6247A"/>
+<use href="#watch" x="97.0" y="106.0" width="30.0" height="30.0"/>
+<text x="112.0" y="147.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">Device <tspan font-style="italic">N</tspan></text>
+<circle cx="83.0" cy="121" r="1.2" fill="#1F2A44"/>
+<circle cx="88.0" cy="121" r="1.2" fill="#1F2A44"/>
+<circle cx="93.0" cy="121" r="1.2" fill="#1F2A44"/>
+<line x1="106.0" y1="68.0" x2="142.2" y2="101.5" stroke="#4A5568" stroke-width="1.30"/>
+<polygon points="146.0,105.0 140.6,103.2 143.7,99.8" fill="#4A5568"/>
+<use href="#watch" x="135.0" y="106.0" width="30.0" height="30.0"/>
+<text x="150.0" y="147.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">New user</text>
+<text x="150.0" y="157.0" font-family="Times New Roman, Times, serif" font-size="8.0" font-weight="normal" font-style="normal" text-anchor="middle" fill="#111">(held out)</text>
+<path d="M10 152 v4 H128 v-4" fill="none" stroke="#1F2A44" stroke-width="0.9"/>
+<text x="69.0" y="166.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">Training clients</text>
+<use href="#lock" x="24.5" y="177.5" width="11.0" height="11.0"/>
+<text x="39.0" y="186.0" font-family="Times New Roman, Times, serif" font-size="8.0" font-weight="normal" font-style="italic" text-anchor="start" fill="#333">Raw recordings stay on device</text>
+<rect x="172" y="18" width="151" height="172" rx="6" fill="#FAFBFD" stroke="#6B778C" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="255.5" y="31.0" font-family="Times New Roman, Times, serif" font-size="9.0" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">Local candidates</text>
+<use href="#nnS" x="235.0" y="40.0" width="24.0" height="24.0"/>
+<text x="264.0" y="51.0" font-family="Times New Roman, Times, serif" font-size="10.5" font-weight="bold" font-style="italic" text-anchor="start" fill="#4A5568">S</text>
+<text x="264.0" y="61.0" font-family="Times New Roman, Times, serif" font-size="8.0" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Global</text>
+<use href="#nnS" x="235.0" y="78.0" width="24.0" height="24.0"/>
+<text x="264.0" y="89.0" font-family="Times New Roman, Times, serif" font-size="10.5" font-weight="bold" font-style="italic" text-anchor="start" fill="#1F6FD0">G</text>
+<text x="264.0" y="99.0" font-family="Times New Roman, Times, serif" font-size="8.0" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Prior-corrected</text>
+<use href="#nnS" x="235.0" y="116.0" width="24.0" height="24.0"/>
+<text x="264.0" y="127.0" font-family="Times New Roman, Times, serif" font-size="10.5" font-weight="bold" font-style="italic" text-anchor="start" fill="#E8731A">S+h</text>
+<text x="264.0" y="137.0" font-family="Times New Roman, Times, serif" font-size="8.0" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Linear correction</text>
+<use href="#nnP" x="235.0" y="154.0" width="24.0" height="24.0"/>
+<text x="264.0" y="165.0" font-family="Times New Roman, Times, serif" font-size="10.5" font-weight="bold" font-style="italic" text-anchor="start" fill="#7B4FB8">P</text>
+<text x="264.0" y="175.0" font-family="Times New Roman, Times, serif" font-size="8.0" font-weight="normal" font-style="normal" text-anchor="start" fill="#111">Personal head</text>
+<use href="#bars" x="213.5" y="82.5" width="15.0" height="15.0"/>
+<use href="#sliders" x="213.5" y="120.5" width="15.0" height="15.0"/>
+<text x="232.5" y="93.0" font-family="Times New Roman, Times, serif" font-size="9.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F2A44">+</text>
+<text x="232.5" y="131.0" font-family="Times New Roman, Times, serif" font-size="9.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F2A44">+</text>
+<line x1="111.0" y1="52.0" x2="227.8" y2="52.0" stroke="#4A5568" stroke-width="1.30"/>
+<polygon points="233.0,52.0 227.8,54.3 227.8,49.7" fill="#4A5568"/>
+<use href="#db" x="178.0" y="118.0" width="20.0" height="20.0"/>
+<text x="188.0" y="106.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">Local</text>
+<text x="188.0" y="115.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">data</text>
+<line x1="197.0" y1="120.0" x2="209.3" y2="99.5" stroke="#2E9E5B" stroke-width="1.30"/>
+<polygon points="212.0,95.0 211.3,100.6 207.4,98.3" fill="#2E9E5B"/>
+<line x1="199.0" y1="128.0" x2="206.8" y2="128.0" stroke="#2E9E5B" stroke-width="1.30"/>
+<polygon points="212.0,128.0 206.8,130.3 206.8,125.7" fill="#2E9E5B"/>
+<line x1="197.0" y1="136.0" x2="229.9" y2="160.9" stroke="#2E9E5B" stroke-width="1.30"/>
+<polygon points="234.0,164.0 228.5,162.7 231.2,159.0" fill="#2E9E5B"/>
+<line x1="8.0" y1="207.0" x2="30.8" y2="207.0" stroke="#4A5568" stroke-width="1.30"/>
+<polygon points="36.0,207.0 30.8,209.3 30.8,204.7" fill="#4A5568"/>
+<text x="42.0" y="210.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Global model broadcast</text>
+<line x1="8.0" y1="219.0" x2="30.8" y2="219.0" stroke="#D6247A" stroke-width="1.30" stroke-dasharray="4 2.5"/>
+<polygon points="36.0,219.0 30.8,221.3 30.8,216.7" fill="#D6247A"/>
+<text x="42.0" y="222.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Updates + statistics upload</text>
+<line x1="8.0" y1="231.0" x2="30.8" y2="231.0" stroke="#2E9E5B" stroke-width="1.30"/>
+<polygon points="36.0,231.0 30.8,233.3 30.8,228.7" fill="#2E9E5B"/>
+<text x="42.0" y="234.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Local adaptation</text>
+<use href="#nnS" x="174.0" y="201.0" width="12.0" height="12.0"/>
+<text x="192.0" y="210.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Global model <tspan font-style="italic">S</tspan></text>
+<use href="#bars" x="174.0" y="213.0" width="12.0" height="12.0"/>
+<text x="192.0" y="222.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Class-count offset <tspan font-style="italic">a</tspan></text>
+<use href="#sliders" x="174.0" y="225.0" width="12.0" height="12.0"/>
+<text x="192.0" y="234.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Linear correction <tspan font-style="italic">h</tspan></text>
+<text x="166.0" y="251.0" font-family="Times New Roman, Times, serif" font-size="9.0" font-weight="normal" font-style="normal" text-anchor="middle" fill="#111">(a)</text>
+<rect x="338" y="10" width="174" height="186" fill="#fff" stroke="#1F2A44" stroke-width="1.1"/>
+<use href="#badge" x="377.0" y="32.0" width="30.0" height="30.0"/>
+<text x="392.0" y="25.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">User <tspan font-style="italic">U</tspan></text>
+<use href="#chip" x="447.0" y="32.0" width="30.0" height="30.0"/>
+<text x="462.0" y="25.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">Sensing setup <tspan font-style="italic">D</tspan></text>
+<use href="#labels" x="357.0" y="91.0" width="30.0" height="30.0"/>
+<text x="343.0" y="132.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Activity <tspan font-style="italic">Y</tspan></text>
+<use href="#signal" x="415.0" y="91.0" width="30.0" height="30.0"/>
+<text x="419.0" y="132.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Signal <tspan font-style="italic">X</tspan></text>
+<use href="#tag" x="470.0" y="91.0" width="30.0" height="30.0"/>
+<text x="485.0" y="132.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">Prediction <tspan font-style="italic">&#374;</tspan></text>
+<use href="#clock" x="389.0" y="148.0" width="30.0" height="30.0"/>
+<text x="404.0" y="189.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#111">Hour <tspan font-style="italic">H</tspan></text>
+<line x1="386.0" y1="64.0" x2="378.8" y2="84.1" stroke="#1F6FD0" stroke-width="1.50"/>
+<polygon points="377.0,89.0 376.6,83.3 380.9,84.9" fill="#1F6FD0"/>
+<line x1="398.0" y1="146.0" x2="391.3" y2="119.0" stroke="#1F6FD0" stroke-width="1.50"/>
+<polygon points="390.0,114.0 393.5,118.5 389.0,119.6" fill="#1F6FD0"/>
+<line x1="389.0" y1="104.0" x2="407.8" y2="104.0" stroke="#E8731A" stroke-width="1.50"/>
+<polygon points="413.0,104.0 407.8,106.3 407.8,101.7" fill="#E8731A"/>
+<line x1="400.0" y1="64.0" x2="417.7" y2="85.0" stroke="#E8731A" stroke-width="1.50"/>
+<polygon points="421.0,89.0 415.9,86.5 419.4,83.5" fill="#E8731A"/>
+<line x1="455.0" y1="64.0" x2="440.9" y2="84.7" stroke="#E8731A" stroke-width="1.50"/>
+<polygon points="438.0,89.0 439.0,83.4 442.8,86.0" fill="#E8731A"/>
+<line x1="408.0" y1="146.0" x2="411.4" y2="119.2" stroke="#E8731A" stroke-width="1.50" stroke-dasharray="4 2.5"/>
+<polygon points="412.0,114.0 413.6,119.4 409.1,118.9" fill="#E8731A"/>
+<line x1="447.0" y1="106.0" x2="462.8" y2="106.0" stroke="#4A5568" stroke-width="1.50"/>
+<polygon points="468.0,106.0 462.8,108.3 462.8,103.7" fill="#4A5568"/>
+<g color="#B3261E">
+<use href="#bolt" x="476.5" y="37.5" width="13.0" height="13.0"/>
+</g>
+<g color="#D99A00">
+<use href="#bolt" x="418.5" y="153.5" width="13.0" height="13.0"/>
+</g>
+<line x1="338.0" y1="207.0" x2="358.8" y2="207.0" stroke="#1F6FD0" stroke-width="1.50"/>
+<polygon points="364.0,207.0 358.8,209.3 358.8,204.7" fill="#1F6FD0"/>
+<text x="370.0" y="210.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Activity generation (habit)</text>
+<line x1="338.0" y1="219.0" x2="358.8" y2="219.0" stroke="#E8731A" stroke-width="1.50"/>
+<polygon points="364.0,219.0 358.8,221.3 358.8,216.7" fill="#E8731A"/>
+<text x="370.0" y="222.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Signal generation (appearance)</text>
+<g color="#B3261E">
+<use href="#bolt" x="338.5" y="225.5" width="11.0" height="11.0"/>
+</g>
+<text x="352.0" y="234.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Sensing change</text>
+<g color="#D99A00">
+<use href="#bolt" x="420.5" y="225.5" width="11.0" height="11.0"/>
+</g>
+<text x="434.0" y="234.0" font-family="Times New Roman, Times, serif" font-size="8.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#111">Time mismatch</text>
+<text x="425.0" y="251.0" font-family="Times New Roman, Times, serif" font-size="9.0" font-weight="normal" font-style="normal" text-anchor="middle" fill="#111">(b)</text>
+</svg>
